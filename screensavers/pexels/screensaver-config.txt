@@ -1,0 +1,9 @@
+[Plugin Metadata]
+version = 1.0.0
+use.websocket = False
+python.dependencies = requests
+
+[Plugin Configuration]
+update.period = 10
+page.size = 12
+topics = nature, animals, forest, city

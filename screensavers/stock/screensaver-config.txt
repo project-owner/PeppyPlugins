@@ -1,0 +1,8 @@
+[Plugin Metadata]
+version = 1.0.0
+use.websocket = False
+python.dependencies = requests
+
+[Plugin Configuration]
+update.period = 16
+ticker = AAPL, AMZN, MSFT, NFLX

@@ -1,0 +1,28 @@
+[Plugin Metadata]
+version = 1.0.0
+use.websocket = False
+
+[Plugin Configuration]
+update.period = 6
+type = font
+military.time.format = False
+animated = True
+clock.size = 30
+font.name = 
+show.seconds = False
+multi.color = False
+image.folder = Tube-Orange
+color = 255, 190, 120
+
+[colors]
+hour.1 = 255, 8, 84
+hour.2 = 255, 200, 100
+hour.separator = 255, 255, 100
+minute.1 = 100, 255, 100
+minute.2 = 150, 150, 255
+minute.separator = 100, 100, 255
+second.1 = 255, 100, 255
+second.2 = 255, 161, 145
+
+[Colors]
+

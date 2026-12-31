@@ -1,0 +1,7 @@
+[Plugin Metadata]
+version = 1.0.0
+use.websocket = False
+
+[Plugin Configuration]
+update.period = 5
+vertical.size.percent = 30

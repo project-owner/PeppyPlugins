@@ -1,0 +1,18 @@
+[Plugin Metadata]
+version = 1.0.0
+use.websocket = True
+
+[Plugin Configuration]
+update.period = 1
+rss.refresh.minutes = 20
+max.items.per.feed = 15
+filter.by.language = True
+depth.layers = 3
+max.streams = 18
+base.speed = 4.2
+min.font.size = 16
+max.font.size = 34
+foreground.color = 0, 255, 65
+background.color = 0, 0, 0
+overlay.scroll.speed = 1.0
+overlay.show.qr = True

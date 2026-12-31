@@ -1,0 +1,926 @@
+[
+  {
+    "registry": "Global News List",
+    "language": "Czech",
+    "topic": "News",
+    "name": "Aktualne - Zprávy",
+    "url": "https://zpravy.aktualne.cz/rss/"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Czech",
+    "topic": "News",
+    "name": "CT24 - Hlavní zprávy",
+    "url": "https://ct24.ceskatelevize.cz/rss/hlavni-zpravy"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Czech",
+    "topic": "News",
+    "name": "Denik - Vše",
+    "url": "https://www.denik.cz/rss/vse.xml"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Czech",
+    "topic": "News",
+    "name": "Echo24 - Nejnovější",
+    "url": "https://www.echo24.cz/rss/s"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Czech",
+    "topic": "News",
+    "name": "Expats.cz - Latest news",
+    "url": "https://www.expats.cz/feed/"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Czech",
+    "topic": "News",
+    "name": "Forum24 - Nejnovější",
+    "url": "https://www.forum24.cz/feed"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Czech",
+    "topic": "News",
+    "name": "HN - Vše",
+    "url": "https://hn.cz/?m=rss"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Czech",
+    "topic": "News",
+    "name": "iDNES - Zpravodaj",
+    "url": "https://servis.idnes.cz/rss.aspx?c=zpravodaj"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Czech",
+    "topic": "News",
+    "name": "iROZHLAS - Zprávy",
+    "url": "https://www.irozhlas.cz/rss/irozhlas"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Czech",
+    "topic": "News",
+    "name": "Novinky - Nejnovější",
+    "url": "https://www.novinky.cz/rss"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Czech",
+    "topic": "News",
+    "name": "RadioPrague - Latest articles (English)",
+    "url": "https://english.radio.cz/rcz-rss/en"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Czech",
+    "topic": "News",
+    "name": "SeznamZpravy - Nejnovější",
+    "url": "https://www.seznamzpravy.cz/rss"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Dutch",
+    "topic": "News",
+    "name": "7sur7 - Home",
+    "url": "https://www.7sur7.be/home/rss.xml"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Dutch",
+    "topic": "News",
+    "name": "DeMorgen - In het nieuws",
+    "url": "https://www.demorgen.be/in-het-nieuws/rss.xml"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Dutch",
+    "topic": "News",
+    "name": "DutchNews - All news",
+    "url": "https://www.dutchnews.nl/feed/"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Dutch",
+    "topic": "News",
+    "name": "Euractiv - All news",
+    "url": "https://www.euractiv.com/feed/"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Dutch",
+    "topic": "News",
+    "name": "HLN - Home",
+    "url": "https://www.hln.be/home/rss.xml"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Dutch",
+    "topic": "News",
+    "name": "NOS - Algemeen",
+    "url": "https://feeds.nos.nl/nosnieuwsalgemeen"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Dutch",
+    "topic": "News",
+    "name": "NOS - Binnenland",
+    "url": "https://feeds.nos.nl/nosnieuwsbinnenland"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Dutch",
+    "topic": "News",
+    "name": "NOS - Buitenland",
+    "url": "https://feeds.nos.nl/nosnieuwsbuitenland"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Dutch",
+    "topic": "News",
+    "name": "NOS - Cultuur en media",
+    "url": "https://feeds.nos.nl/nosnieuwscultuurenmedia"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Dutch",
+    "topic": "News",
+    "name": "NOS - Economie",
+    "url": "https://feeds.nos.nl/nosnieuwseconomie"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Dutch",
+    "topic": "News",
+    "name": "NOS - Politiek",
+    "url": "https://feeds.nos.nl/nosnieuwspolitiek"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Dutch",
+    "topic": "News",
+    "name": "NOS - Sport",
+    "url": "https://feeds.nos.nl/nossportalgemeen"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Dutch",
+    "topic": "News",
+    "name": "NOS - Tech",
+    "url": "https://feeds.nos.nl/nosnieuwstech"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Dutch",
+    "topic": "News",
+    "name": "NRC - Alle artikelen",
+    "url": "https://www.nrc.nl/rss/"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Dutch",
+    "topic": "News",
+    "name": "NU.nl - Algemeen",
+    "url": "https://www.nu.nl/rss/Algemeen"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "English",
+    "topic": "News",
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/feed/1948/rss.xml"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "English",
+    "topic": "Music",
+    "name": "Metal Injection",
+    "url": "http://feeds.feedburner.com/metalinjection"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "English",
+    "topic": "Photography",
+    "name": "500px",
+    "url": "https://iso.500px.com/feed/"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "English",
+    "topic": "Architecture",
+    "name": "A Weekly Dose of Architecture Books",
+    "url": "http://feeds.feedburner.com/archidose"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "English",
+    "topic": "Movies",
+    "name": "/Film",
+    "url": "https://feeds2.feedburner.com/slashfilm"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "English",
+    "topic": "Books",
+    "name": "A year of reading the world",
+    "url": "https://ayearofreadingtheworld.com/feed/"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "English",
+    "topic": "Tech",
+    "name": "Accidental Tech Podcast",
+    "url": "https://atp.fm/rss"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "English",
+    "topic": "Science",
+    "name": "60-Second Science",
+    "url": "http://rss.sciam.com/sciam/60secsciencepodcast"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "English",
+    "topic": "Space",
+    "name": "Latest from Space.com",
+    "url": "https://www.space.com/feeds/all"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "English",
+    "topic": "Programming",
+    "name": "Better Programming - Medium",
+    "url": "https://medium.com/feed/better-programming"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "English",
+    "topic": "Gaming",
+    "name": "Eurogamer.net Latest Articles Feed",
+    "url": "https://www.eurogamer.net/?format=rss"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "English",
+    "topic": "History",
+    "name": "30 for 30 Podcasts",
+    "url": "https://feeds.megaphone.fm/ESP5765452710"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "English",
+    "topic": "Sports",
+    "name": "BBC Sport",
+    "url": "http://feeds.bbci.co.uk/sport/rss.xml"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "English",
+    "topic": "Travel",
+    "name": "Adventure.com",
+    "url": "http://adventure.com/feed/"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "English",
+    "topic": "Food",
+    "name": "Budget Bytes",
+    "url": "http://budgetbytes.blogspot.com/feeds/posts/default"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "French",
+    "topic": "News",
+    "name": "france24.com",
+    "url": "https://www.france24.com/en/rss"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "French",
+    "topic": "News",
+    "name": "Franceinfo - Les Titres",
+    "url": "https://www.francetvinfo.fr/titres.rss"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "French",
+    "topic": "News",
+    "name": "L'essentiel",
+    "url": "https://www.sudouest.fr/essentiel/rss.xml"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "French",
+    "topic": "News",
+    "name": "L'Obs - A la une",
+    "url": "https://www.nouvelobs.com/a-la-une/rss.xml"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "French",
+    "topic": "News",
+    "name": "La Dépêche du Midi : actualités et info en direct de la région Occitanie et des environs - ladepeche.fr",
+    "url": "https://www.ladepeche.fr/rss.xml"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "French",
+    "topic": "News",
+    "name": "Le Huffington Post",
+    "url": "https://www.huffingtonpost.fr/feeds/index.xml"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "French",
+    "topic": "News",
+    "name": "Le Monde.fr - Actualités et Infos en France et dans le monde",
+    "url": "https://www.lemonde.fr/rss/une.xml"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "French",
+    "topic": "News",
+    "name": "Mediapart",
+    "url": "https://www.mediapart.fr/articles/feed"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "French",
+    "topic": "News",
+    "name": "Ouest-France - Actualité",
+    "url": "https://www.ouest-france.fr/rss-en-continu.xml"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "French",
+    "topic": "News",
+    "name": "Paris Star",
+    "url": "https://www.parisstaronline.com/feed"
+  },
+  {
+    "registry": "Global News List",
+    "language": "French",
+    "topic": "News",
+    "name": "20Minutes - À la une",
+    "url": "https://www.20minutes.fr/feeds/rss-une.xml"
+  },
+  {
+    "registry": "Global News List",
+    "language": "French",
+    "topic": "News",
+    "name": "Euronews - News (English)",
+    "url": "https://www.euronews.com/rss?format=mrss&level=theme&name=news"
+  },
+  {
+    "registry": "Global News List",
+    "language": "French",
+    "topic": "News",
+    "name": "Euronews - Small Business",
+    "url": "http://feeds.feedburner.com/euronews/en/home/"
+  },
+  {
+    "registry": "Global News List",
+    "language": "French",
+    "topic": "News",
+    "name": "France24 - Africa",
+    "url": "https://www.france24.com/en/africa/rss"
+  },
+  {
+    "registry": "Global News List",
+    "language": "French",
+    "topic": "News",
+    "name": "France24 - Americas",
+    "url": "https://www.france24.com/en/americas/rss"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "German",
+    "topic": "News",
+    "name": "Deutsche Welle",
+    "url": "https://rss.dw.com/rdf/rss-en-all"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "German",
+    "topic": "News",
+    "name": "tagesschau.de - Die Nachrichten der ARD",
+    "url": "http://www.tagesschau.de/xml/rss2"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "German",
+    "topic": "News",
+    "name": "ZEIT ONLINE | Nachrichten, Hintergründe und Debatten",
+    "url": "http://newsfeed.zeit.de/index"
+  },
+  {
+    "registry": "Global News List",
+    "language": "German",
+    "topic": "News",
+    "name": "DerStandard - Alle",
+    "url": "https://www.derstandard.at/rss"
+  },
+  {
+    "registry": "Global News List",
+    "language": "German",
+    "topic": "News",
+    "name": "DerStandard - Inland",
+    "url": "https://www.derstandard.at/rss/inland"
+  },
+  {
+    "registry": "Global News List",
+    "language": "German",
+    "topic": "News",
+    "name": "DerStandard - International",
+    "url": "https://www.derstandard.at/rss/international"
+  },
+  {
+    "registry": "Global News List",
+    "language": "German",
+    "topic": "News",
+    "name": "DerStandard - Sport",
+    "url": "https://www.derstandard.at/rss/sport"
+  },
+  {
+    "registry": "Global News List",
+    "language": "German",
+    "topic": "News",
+    "name": "DerStandard - Wirtschaft",
+    "url": "https://www.derstandard.at/rss/wirtschaft"
+  },
+  {
+    "registry": "Global News List",
+    "language": "German",
+    "topic": "News",
+    "name": "DiePresse - Alle",
+    "url": "https://www.diepresse.com/rss/"
+  },
+  {
+    "registry": "Global News List",
+    "language": "German",
+    "topic": "News",
+    "name": "DW - Business",
+    "url": "https://rss.dw.com/rdf/rss-en-bus"
+  },
+  {
+    "registry": "Global News List",
+    "language": "German",
+    "topic": "News",
+    "name": "DW - Culture",
+    "url": "https://rss.dw.com/rdf/rss-en-cul"
+  },
+  {
+    "registry": "Global News List",
+    "language": "German",
+    "topic": "News",
+    "name": "DW - Europe",
+    "url": "https://rss.dw.com/rdf/rss-en-eu"
+  },
+  {
+    "registry": "Global News List",
+    "language": "German",
+    "topic": "News",
+    "name": "DW - Germany",
+    "url": "https://rss.dw.com/rdf/rss-en-ger"
+  },
+  {
+    "registry": "Global News List",
+    "language": "German",
+    "topic": "News",
+    "name": "DW - Nachrichten (Deutsch)",
+    "url": "https://rss.dw.com/rdf/rss-de-all"
+  },
+  {
+    "registry": "Global News List",
+    "language": "German",
+    "topic": "News",
+    "name": "DW - Sports",
+    "url": "https://rss.dw.com/rdf/rss-en-sports"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Italian",
+    "topic": "News",
+    "name": "Il Mattino Web",
+    "url": "https://www.ilmattino.it/?sez=XML&args&p=search&args[box]=Home&limit=20&layout=rss"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Italian",
+    "topic": "News",
+    "name": "Internazionale",
+    "url": "https://www.internazionale.it/sitemaps/rss.xml"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Italian",
+    "topic": "News",
+    "name": "Italy | The Guardian",
+    "url": "https://www.theguardian.com/world/italy/rss"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Italian",
+    "topic": "News",
+    "name": "Milan News",
+    "url": "https://www.milannews.it/rss/"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Italian",
+    "topic": "News",
+    "name": "Panorama",
+    "url": "https://www.panorama.it/feeds/feed.rss"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Italian",
+    "topic": "News",
+    "name": "Repubblica.it > Homepage",
+    "url": "https://www.repubblica.it/rss/homepage/rss2.0.xml"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Italian",
+    "topic": "News",
+    "name": "RSS di   - ANSA.it",
+    "url": "https://www.ansa.it/sito/ansait_rss.xml"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Italian",
+    "topic": "News",
+    "name": "RSS DiariodelWeb.it",
+    "url": "https://www.diariodelweb.it/rss/home/"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Italian",
+    "topic": "News",
+    "name": "The Local",
+    "url": "https://feeds.thelocal.com/rss/it"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Italian",
+    "topic": "News",
+    "name": "ANSA - Cultura",
+    "url": "https://www.ansa.it/sito/notizie/cultura/cultura_rss.xml"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Italian",
+    "topic": "News",
+    "name": "ANSA - Economia",
+    "url": "https://www.ansa.it/sito/notizie/economia/economia_rss.xml"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Italian",
+    "topic": "News",
+    "name": "ANSA - English",
+    "url": "https://www.ansa.it/english/news/english_nr_rss.xml"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Italian",
+    "topic": "News",
+    "name": "ANSA - Mondo",
+    "url": "https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Italian",
+    "topic": "News",
+    "name": "ANSA - Politica",
+    "url": "https://www.ansa.it/sito/notizie/politica/politica_rss.xml"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Italian",
+    "topic": "News",
+    "name": "ANSA - Sport",
+    "url": "https://www.ansa.it/sito/notizie/sport/sport_rss.xml"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Polish",
+    "topic": "News",
+    "name": "Dziennik.pl Dziennik - dziennik.pl",
+    "url": "http://rss.dziennik.pl/Dziennik-PL/"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Polish",
+    "topic": "News",
+    "name": "GazetaPrawna.pl - biznes, podatki, prawo, finanse, wiadomości, praca",
+    "url": "http://rss.gazetaprawna.pl/GazetaPrawna"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Polish",
+    "topic": "News",
+    "name": "Najnowsze",
+    "url": "http://feeds.feedburner.com/wPolitycepl"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Polish",
+    "topic": "News",
+    "name": "Newsweek Polska",
+    "url": "https://www.newsweek.pl/rss.xml"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Polish",
+    "topic": "News",
+    "name": "RMF24.pl",
+    "url": "https://www.rmf24.pl/feed"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Polish",
+    "topic": "News",
+    "name": "www.wirtualnemedia.pl",
+    "url": "https://www.wirtualnemedia.pl/rss/wirtualnemedia_rss.xml"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Polish",
+    "topic": "News",
+    "name": "GazetaPl - Wiadomości",
+    "url": "https://wiadomosci.gazeta.pl/pub/rss/wiadomosci.htm"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Polish",
+    "topic": "News",
+    "name": "Interia - Wydarzenia",
+    "url": "https://wydarzenia.interia.pl/feed"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Polish",
+    "topic": "News",
+    "name": "MoneyPl - Najnowsze",
+    "url": "https://www.money.pl/rss/rss.xml"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Polish",
+    "topic": "News",
+    "name": "NotesFromPoland - All news",
+    "url": "https://notesfrompoland.com/feed/"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Polish",
+    "topic": "News",
+    "name": "OKOpress - Najnowsze",
+    "url": "https://oko.press/feed/"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Polish",
+    "topic": "News",
+    "name": "PolsatNews - Polska",
+    "url": "https://www.polsatnews.pl/rss/polska.xml"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Polish",
+    "topic": "News",
+    "name": "PolsatNews - Wszystkie",
+    "url": "https://www.polsatnews.pl/rss/wszystkie.xml"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Polish",
+    "topic": "News",
+    "name": "PolsatNews - Świat",
+    "url": "https://www.polsatnews.pl/rss/swiat.xml"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Polish",
+    "topic": "News",
+    "name": "TVN24 - Najnowsze",
+    "url": "https://tvn24.pl/najnowsze.xml"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Russian",
+    "topic": "News",
+    "name": "Lenta.ru : Новости\" description=\"Новости, статьи, фотографии, видео. Семь дней в неделю, 24 часа в сутки.",
+    "url": "https://lenta.ru/rss"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Russian",
+    "topic": "News",
+    "name": "Meduza.io\" description=\"Мы выбираем для вас самые важные новости и готовим лучшие тексты о том, что происходит в России и мире.",
+    "url": "https://meduza.io/rss/all"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Russian",
+    "topic": "News",
+    "name": "NEWSru.com :: Главные новости\" description=\"Все новости России и мира от NEWSru.com.",
+    "url": "https://rss.newsru.com/top/big/"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Russian",
+    "topic": "News",
+    "name": "PravdaReport\" description=\"PravdaReport: Russian news and analysis",
+    "url": "https://www.pravdareport.com/export.xml"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Russian",
+    "topic": "News",
+    "name": "RT - Daily news\" description=\"RT : Today",
+    "url": "https://www.rt.com/rss/"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Russian",
+    "topic": "News",
+    "name": "TASS\" description=\"TASS News Agency",
+    "url": "http://tass.com/rss/v2.xml"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Russian",
+    "topic": "News",
+    "name": "The Moscow Times - Independent News From Russia\" description=\"The Moscow Times offers everything you need to know about Russia: Breaking news, top stories, business, analysis, opinion, multimedia, upcoming cultural events",
+    "url": "https://www.themoscowtimes.com/rss/news"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Russian",
+    "topic": "News",
+    "name": "Все материалы - Московский Комсомолец\" description=\"Московский Комсомолец",
+    "url": "https://www.mk.ru/rss/index.xml"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Russian",
+    "topic": "News",
+    "name": "Газета \"Коммерсантъ\". Главное\" description=\"Ежедневная иллюстрированная общенациональная деловая газета",
+    "url": "https://www.kommersant.ru/RSS/main.xml"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Russian",
+    "topic": "News",
+    "name": "Газета.Ru - Первая полоса\" description=\"Первая полоса одной из самых популярных российских интернет-газет. Российские и зарубежные новости в режиме он-лайн; важнейшие политические и экономические события в их развитии. Оригинальный взгляд, глубокий анализ и точный прогноз.",
+    "url": "https://www.gazeta.ru/export/rss/first.xml"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Russian",
+    "topic": "News",
+    "name": "Российская Газета\" description=\"Российская газета",
+    "url": "https://rg.ru/xml/index.xml"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Russian",
+    "topic": "News",
+    "name": "Kommersant - Economy",
+    "url": "https://www.kommersant.ru/RSS/section-economics.xml"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Russian",
+    "topic": "News",
+    "name": "Kommersant - Latest",
+    "url": "https://www.kommersant.ru/RSS/news.xml"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Russian",
+    "topic": "News",
+    "name": "Kommersant - World",
+    "url": "https://www.kommersant.ru/RSS/section-world.xml"
+  },
+  {
+    "registry": "Global News List",
+    "language": "Russian",
+    "topic": "News",
+    "name": "RBC - Latest",
+    "url": "https://rssexport.rbc.ru/rbcnews/news/30/full.rss"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Spanish",
+    "topic": "News",
+    "name": "24 Horas",
+    "url": "https://www.24-horas.mx/feed/"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Spanish",
+    "topic": "News",
+    "name": "8 Columnas",
+    "url": "https://8columnas.com.mx/feed/"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Spanish",
+    "topic": "News",
+    "name": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Spanish",
+    "topic": "News",
+    "name": "El Informador :: Noticias de Jalisco, México, Deportes & Entretenimiento",
+    "url": "https://www.informador.mx/rss/ultimas-noticias.xml"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Spanish",
+    "topic": "News",
+    "name": "EL PAÍS: el periódico global",
+    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Spanish",
+    "topic": "News",
+    "name": "ElDiario.es - ElDiario.es",
+    "url": "https://www.eldiario.es/rss/"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Spanish",
+    "topic": "News",
+    "name": "ElNorte",
+    "url": "https://www.elnorte.com/rss/portada.xml"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Spanish",
+    "topic": "News",
+    "name": "España",
+    "url": "https://rss.elconfidencial.com/espana/"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Spanish",
+    "topic": "News",
+    "name": "Euro Weekly News Spain",
+    "url": "https://www.euroweeklynews.com/feed/"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Spanish",
+    "topic": "News",
+    "name": "huffingtonpost.es",
+    "url": "https://www.huffingtonpost.es/feeds/index.xml"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Spanish",
+    "topic": "News",
+    "name": "Mexico News Daily",
+    "url": "https://mexiconewsdaily.com/feed/"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Spanish",
+    "topic": "News",
+    "name": "Mexico | The Guardian",
+    "url": "https://www.theguardian.com/world/mexico/rss"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Spanish",
+    "topic": "News",
+    "name": "Portada // expansion",
+    "url": "https://e00-expansion.uecdn.es/rss/portada.xml"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Spanish",
+    "topic": "News",
+    "name": "Portada, El Siglo de Torreón",
+    "url": "https://www.elsiglodetorreon.com.mx/index.xml"
+  },
+  {
+    "registry": "Awesome RSS Feeds",
+    "language": "Spanish",
+    "topic": "News",
+    "name": "Reforma",
+    "url": "https://www.reforma.com/rss/portada.xml"
+  }
+]

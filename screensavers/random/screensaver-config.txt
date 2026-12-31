@@ -1,0 +1,7 @@
+[Plugin Metadata]
+version = 1.0.0
+use.websocket = False
+
+[Plugin Configuration]
+update.period = 20
+savers = clock,pexels,logo,lyrics,peppyweather,slideshow,peppymeter,spectrum,monitor,stock,horoscope
