@@ -27,7 +27,7 @@
         "es": "Salvapantallas de reloj digital y basado en imágenes"
       },
       "dependencies": [],
-      "previewUrl": "https://githubusercontent.comclock/plugin.png"
+      "previewUrl": "https://https://githubusercontent.com/project-owner/PeppyPlugins/main/screensavers/clock/plugin.png"
     },
     {
       "id": "horoscope",
@@ -56,7 +56,7 @@
         "es": "Salvapantallas de horóscopo diario"
       },
       "dependencies": [],
-      "previewUrl": "https://githubusercontent.comhoroscope/plugin.png"
+      "previewUrl": "https://https://githubusercontent.com/project-owner/PeppyPlugins/main/screensavers/horoscope/plugin.png"
     },
     {
       "id": "logo",
@@ -85,7 +85,7 @@
         "es": "Muestra el logotipo de la emisora o la carátula del álbum"
       },
       "dependencies": [],
-      "previewUrl": "https://githubusercontent.comlogo/plugin.png"
+      "previewUrl": "https://https://githubusercontent.com/project-owner/PeppyPlugins/main/screensavers/logo/plugin.png"
     },
     {
       "id": "lyrics",
@@ -114,7 +114,7 @@
         "es": "Muestra la letra de la canción en reproducción"
       },
       "dependencies": [],
-      "previewUrl": "https://githubusercontent.comlyrics/plugin.png"
+      "previewUrl": "https://https://githubusercontent.com/project-owner/PeppyPlugins/main/screensavers/lyrics/plugin.png"
     },
     {
       "id": "monitor",
@@ -145,7 +145,7 @@
       "dependencies": [
         "psutil>=5.9.0"
       ],
-      "previewUrl": "https://githubusercontent.commonitor/plugin.png"
+      "previewUrl": "https://https://githubusercontent.com/project-owner/PeppyPlugins/main/screensavers/monitor/plugin.png"
     },
     {
       "id": "news",
@@ -174,7 +174,7 @@
         "es": "Salvapantallas de noticias RSS Matrix 3D"
       },
       "dependencies": [],
-      "previewUrl": "https://githubusercontent.comnews/plugin.png"
+      "previewUrl": "https://https://githubusercontent.com/project-owner/PeppyPlugins/main/screensavers/news/plugin.png"
     },
     {
       "id": "peppymeter",
@@ -205,7 +205,7 @@
       "dependencies": [
         "numpy"
       ],
-      "previewUrl": "https://githubusercontent.compeppymeter/plugin.png"
+      "previewUrl": "https://https://githubusercontent.com/project-owner/PeppyPlugins/main/screensavers/peppymeter/plugin.png"
     },
     {
       "id": "peppyweather",
@@ -236,7 +236,7 @@
       "dependencies": [
         "requests"
       ],
-      "previewUrl": "https://githubusercontent.compeppyweather/plugin.png"
+      "previewUrl": "https://https://githubusercontent.com/project-owner/PeppyPlugins/main/screensavers/peppyweather/plugin.png"
     },
     {
       "id": "pexels",
@@ -267,7 +267,7 @@
       "dependencies": [
         "requests"
       ],
-      "previewUrl": "https://githubusercontent.compexels/plugin.png"
+      "previewUrl": "https://https://githubusercontent.com/project-owner/PeppyPlugins/main/screensavers/pexels/plugin.png"
     },
     {
       "id": "random",
@@ -296,7 +296,7 @@
         "es": "Alterna los salvapantallas instalados en orden aleatorio"
       },
       "dependencies": [],
-      "previewUrl": "https://githubusercontent.comrandom/plugin.png"
+      "previewUrl": "https://https://githubusercontent.com/project-owner/PeppyPlugins/main/screensavers/random/plugin.png"
     },
     {
       "id": "slideshow",
@@ -325,7 +325,7 @@
         "es": "Muestra una presentación de imágenes o carátulas de álbum"
       },
       "dependencies": [],
-      "previewUrl": "https://githubusercontent.comslideshow/plugin.png"
+      "previewUrl": "https://https://githubusercontent.com/project-owner/PeppyPlugins/main/screensavers/slideshow/plugin.png"
     },
     {
       "id": "spectrum",
@@ -356,7 +356,7 @@
       "dependencies": [
         "numpy"
       ],
-      "previewUrl": "https://githubusercontent.comspectrum/plugin.png"
+      "previewUrl": "https://https://githubusercontent.com/project-owner/PeppyPlugins/main/screensavers/spectrum/plugin.png"
     },
     {
       "id": "stock",
@@ -387,7 +387,7 @@
       "dependencies": [
         "requests"
       ],
-      "previewUrl": "https://githubusercontent.comstock/plugin.png"
+      "previewUrl": "https://https://githubusercontent.com/project-owner/PeppyPlugins/main/screensavers/stock/plugin.png"
     }
   ],
   "games": [],
