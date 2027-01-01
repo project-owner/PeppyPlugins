@@ -1,6 +1,8 @@
 [Plugin Metadata]
 version = 1.0.0
 use.websocket = True
+show.in.info.popup = True
+info.popup.order = 1
 
 [Plugin Configuration]
 update.period = 6

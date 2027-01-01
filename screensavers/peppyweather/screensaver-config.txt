@@ -3,6 +3,8 @@ version = 1.0.0
 use.websocket = True
 python.dependencies = requests
 requires.internet = True
+show.in.info.popup = True
+info.popup.order = 2
 
 [Plugin Configuration]
 city = San Francisco

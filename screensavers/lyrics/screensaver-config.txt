@@ -2,6 +2,10 @@
 version = 1.0.0
 use.websocket = True
 requires.internet = True
+show.in.info.popup = True
+info.popup.order = 3
+pass.song.info = True
+excluded.modes = archive, podcasts, audiobooks, ya-streams
 
 [Plugin Configuration]
 update.period = 12
