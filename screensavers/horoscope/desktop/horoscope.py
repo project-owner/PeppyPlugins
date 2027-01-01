@@ -25,7 +25,7 @@ from screensaver.horoscope.desktop.horoscopeutil import (
     HoroscopeUtil, BLUE_THEME, ORANGE_THEME, GREEN_THEME, PINK_THEME, SILVER_THEME, GOLD_THEME
 )
 from screensaver.screensaver import Screensaver
-from util.config import BACKGROUND, SCREEN_BGR_COLOR, HOROSCOPE, SCREENSAVER, LABELS, CURRENT, LANGUAGE
+from util.config import BACKGROUND, SCREEN_BGR_COLOR, SCREENSAVER, LABELS, CURRENT, LANGUAGE
 from itertools import cycle
 
 ZODIAC_SECTION = "Zodiac"
@@ -52,8 +52,8 @@ class Horoscope(Container, Screensaver):
 
         :param util: utility object
         """
-        self.name = HOROSCOPE
-        plugin_folder = HOROSCOPE
+        self.name = "horoscope"
+        plugin_folder = "horoscope"
         Screensaver.__init__(self, self.name, util, plugin_folder)
         self.util = util
         self.config = util.config
@@ -61,7 +61,7 @@ class Horoscope(Container, Screensaver):
         self.screens = []
         Container.__init__(self, self.util, self.rect, (0, 0, 0))
         self.current_screen = None
-        self.icon_folder = os.path.join(os.getcwd(), SCREENSAVER, HOROSCOPE, "images")
+        self.icon_folder = os.path.join(os.getcwd(), SCREENSAVER, "horoscope", "images")
 
         self.signs = []
         for z in ZODIAC:
@@ -130,7 +130,7 @@ class Horoscope(Container, Screensaver):
         pm = getattr(self.util, "plugin_manager", None)
         if pm:
             lang = self.config.get(CURRENT, {}).get(LANGUAGE, "English-USA")
-            plabels = pm.get_labels(HOROSCOPE, lang)
+            plabels = pm.get_labels("horoscope", lang)
             if sign in plabels:
                 return plabels[sign]
         return self.config.get(LABELS, {}).get(sign, sign.capitalize())

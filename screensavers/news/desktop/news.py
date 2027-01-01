@@ -15,7 +15,7 @@ import unicodedata
 from ui.container import Container
 from screensaver.screensaver import Screensaver, PLUGIN_CONFIGURATION
 from util.keys import UTF8
-from util.config import CURRENT, LABELS, LANGUAGE, LOADING, NEWS
+from util.config import CURRENT, LABELS, LANGUAGE, LOADING
 from util.qrutil import render_qr_surface
 
 BROWSER_USER_AGENT = (
@@ -102,7 +102,7 @@ class News(Container, Screensaver):
     def __init__(self, util):
         self.util = util
         self.config = util.config
-        self.name = NEWS
+        self.name = "news"
         plugin_folder = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
 
         Screensaver.__init__(self, self.name, util, self.name, has_exit_area=True)

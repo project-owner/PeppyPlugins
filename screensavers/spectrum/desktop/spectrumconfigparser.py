@@ -31,7 +31,7 @@ FRAME_RATE = "frame.rate"
 FILE_PLUGIN_CONFIG = "screensaver-config.txt"
 FILE_CONFIG = "config.txt"
 FILE_SPECTRUM_CONFIG = "spectrum.txt"
-SPECTRUM = "spectrum"
+"spectrum" = "spectrum"
 EXIT_ON_TOUCH = "exit.on.touch"
 USE_LOGGING = "use.logging"
 USE_TEST_DATA = "use.test.data"
@@ -125,7 +125,7 @@ class SpectrumConfigParser(object):
         c.read(config_path, encoding="utf-8")
         main_sec = PLUGIN_CONFIGURATION if c.has_section(PLUGIN_CONFIGURATION) else CURRENT
 
-        spectrum = c.get(main_sec, SPECTRUM, fallback="")
+        spectrum = c.get(main_sec, "spectrum", fallback="")
         config = {}
         
         if "," in spectrum:
@@ -174,8 +174,8 @@ class SpectrumConfigParser(object):
         config[WIDTH] = width
         config[HEIGHT] = height
 
-        img_folder = os.path.join(os.getcwd(), PACKAGE_SCREENSAVER, SPECTRUM, "images", config[SPECTRUM_FOLDER])
-        legacy_folder = os.path.join(os.getcwd(), PACKAGE_SCREENSAVER, SPECTRUM, config[SPECTRUM_FOLDER])
+        img_folder = os.path.join(os.getcwd(), PACKAGE_SCREENSAVER, "spectrum", "images", config[SPECTRUM_FOLDER])
+        legacy_folder = os.path.join(os.getcwd(), PACKAGE_SCREENSAVER, "spectrum", config[SPECTRUM_FOLDER])
         if not os.path.isdir(img_folder) and not os.path.isdir(legacy_folder):
             logging.debug(f"Not supported screen size: {config[SPECTRUM_FOLDER]}")
             os._exit(0)
@@ -258,7 +258,7 @@ class SpectrumConfigParser(object):
 
     def get_path(self, filename, size=""):
         """ Prepare path inside screensaver/spectrum/images/ (or fallback to screensaver/spectrum/) """
-        base_dir = os.path.join(os.getcwd(), PACKAGE_SCREENSAVER, SPECTRUM)
+        base_dir = os.path.join(os.getcwd(), PACKAGE_SCREENSAVER, "spectrum")
         if size:
             img_path = os.path.join(base_dir, "images", size, filename)
             if os.path.exists(img_path):

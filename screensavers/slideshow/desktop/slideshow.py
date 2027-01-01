@@ -22,7 +22,7 @@ from ui.component import Component
 from ui.container import Container
 from itertools import cycle
 from screensaver.screensaver import Screensaver, PLUGIN_CONFIGURATION
-from util.config import SCREEN_INFO, WIDTH, HEIGHT, SLIDESHOW
+from util.config import SCREEN_INFO, WIDTH, HEIGHT
 from util.util import PACKAGE_SCREENSAVER
 from random import shuffle
 from threading import Thread
@@ -51,7 +51,7 @@ class Slideshow(Container, Screensaver):
         
         :param util: contains configuration object
         """ 
-        self.name = SLIDESHOW
+        self.name = "slideshow"
         plugin_folder = type(self).__name__.lower() 
         Screensaver.__init__(self, self.name, util, plugin_folder)
         Container.__init__(self, util, bounding_box=util.screen_rect, background=self.bg[1], content=self.bg[2], image_filename=self.bg[3])

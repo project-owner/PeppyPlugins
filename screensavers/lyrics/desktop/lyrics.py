@@ -23,7 +23,7 @@ from ui.container import Container
 from random import randrange
 from screensaver.screensaver import Screensaver
 from util.keys import LABELS, LYRICS_NOT_FOUND, kbd_keys, KEY_SELECT, KEY_LEFT, KEY_RIGHT
-from util.config import SCREEN_INFO, WIDTH, HEIGHT, COLORS, COLOR_CONTRAST, COLOR_BRIGHT, LYRICS, \
+from util.config import SCREEN_INFO, WIDTH, HEIGHT, COLORS, COLOR_CONTRAST, COLOR_BRIGHT, "lyrics", \
     GENERATED_IMAGE
 
 class Lyrics(Container, Screensaver):
@@ -38,7 +38,7 @@ class Lyrics(Container, Screensaver):
         
         :param util: utility object
         """        
-        self.name = LYRICS
+        self.name = "lyrics"
         plugin_folder = type(self).__name__.lower() 
         Screensaver.__init__(self, self.name, util, plugin_folder, True)
         Container.__init__(self, util, bounding_box=util.screen_rect, background=self.bg[1], content=self.bg[2], image_filename=self.bg[3])

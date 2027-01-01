@@ -20,7 +20,7 @@ from ui.component import Component
 from ui.container import Container
 from random import randrange
 from screensaver.screensaver import Screensaver, PLUGIN_CONFIGURATION
-from util.config import SCREEN_INFO, WIDTH, HEIGHT, LOGO, GENERATED_IMAGE
+from util.config import SCREEN_INFO, WIDTH, HEIGHT, GENERATED_IMAGE
 
 VERTICAL_SIZE_PERCENT = "vertical.size.percent"
 
@@ -41,7 +41,7 @@ class Logo(Container, Screensaver):
         
         :param util: contains config object
         """
-        self.name = LOGO
+        self.name = "logo"
         plugin_folder = type(self).__name__.lower() 
         Screensaver.__init__(self, self.name, util, plugin_folder)
         Container.__init__(self, util, bounding_box=util.screen_rect, background=self.bg[1], content=self.bg[2], image_filename=self.bg[3])

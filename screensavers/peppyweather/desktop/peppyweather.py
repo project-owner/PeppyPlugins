@@ -29,7 +29,7 @@ from itertools import cycle
 from util.config import BACKGROUND, SCREEN_BGR_COLOR, COLORS, COLOR_DARK_LIGHT, CURRENT, LANGUAGE
 
 SCREENSAVER = "screensaver"
-WEATHER = "peppyweather"
+"peppyweather" = "peppyweather"
 FONT_SIZE = 18
 CITY = "city"
 LATITUDE = "latitude"
@@ -46,7 +46,7 @@ class Peppyweather(Container, Screensaver):
         
         :param util: utility object
         """
-        self.name = WEATHER
+        self.name = "peppyweather"
         plugin_folder = type(self).__name__.lower() 
         Screensaver.__init__(self, self.name, util, plugin_folder)
         self.ready = True
@@ -101,7 +101,7 @@ class Peppyweather(Container, Screensaver):
         """
         self.config = util.config
         util.weather_config[LANGUAGE] = util.get_weather_language_code(util.config[CURRENT][LANGUAGE])
-        path = os.path.join(os.getcwd(), SCREENSAVER, WEATHER)
+        path = os.path.join(os.getcwd(), SCREENSAVER, "peppyweather")
 
         self.util = WeatherUtil(util, self.api_key, util.weather_config, self.config["labels"], self.unit, path)
 

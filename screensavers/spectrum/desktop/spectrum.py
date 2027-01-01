@@ -97,7 +97,7 @@ class Spectrum(Container, ScreensaverSpectrum):
 
         try:
             usage_cfg = self.util.config.get(USAGE, {})
-            self.use_spectrum = bool(usage_cfg.get(SPECTRUM, False) or usage_cfg.get(USE_SPECTRUM, False))
+            self.use_spectrum = bool(usage_cfg.get("spectrum", False) or usage_cfg.get(USE_SPECTRUM, False))
         except Exception:
             self.use_spectrum = False
 

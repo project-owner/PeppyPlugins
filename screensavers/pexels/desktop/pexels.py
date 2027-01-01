@@ -23,7 +23,7 @@ from ui.component import Component
 from ui.container import Container
 from itertools import cycle
 from screensaver.screensaver import Screensaver, PLUGIN_CONFIGURATION
-from util.config import PEXELS, SCREEN_INFO, WIDTH, HEIGHT, GENERATED_IMAGE
+from util.config import SCREEN_INFO, WIDTH, HEIGHT, GENERATED_IMAGE
 from random import shuffle, randrange
 
 PAGE_SIZE = "page.size"
@@ -42,7 +42,7 @@ class Pexels(Container, Screensaver):
         
         :param util: contains configuration object
         """ 
-        self.name = PEXELS
+        self.name = "pexels"
         plugin_folder = type(self).__name__.lower() 
         Screensaver.__init__(self, self.name, util, plugin_folder)
         Container.__init__(self, util, bounding_box=util.screen_rect, background=self.bg[1], content=self.bg[2], image_filename=self.bg[3])
@@ -181,7 +181,7 @@ class Pexels(Container, Screensaver):
             return self.bounding_box
 
         component = Component(self.util)
-        component.name = GENERATED_IMAGE + PEXELS
+        component.name = GENERATED_IMAGE + "pexels"
         component.content = (component.name, slide[1])
         component.image_filename = slide[0]
         size = component.content[1].get_size()

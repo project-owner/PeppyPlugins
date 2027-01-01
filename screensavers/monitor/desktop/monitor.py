@@ -29,7 +29,7 @@ from screensaver.monitor.desktop.monitorutil import (
 )
 from ui.card.dashboard import Dashboard
 from screensaver.screensaver import Screensaver
-from util.config import BACKGROUND, SCREEN_BGR_COLOR, MONITOR, SCREENSAVER, ICONS, ICONS_CATEGORY
+from util.config import BACKGROUND, SCREEN_BGR_COLOR, SCREENSAVER, ICONS, ICONS_CATEGORY
 from itertools import cycle
 
 TIME_FORMAT = "%H:%M:%S"
@@ -42,7 +42,7 @@ class Monitor(Container, Screensaver):
         
         :param util: utility object
         """
-        self.name = MONITOR
+        self.name = "monitor"
         plugin_folder = type(self).__name__.lower() 
         Screensaver.__init__(self, self.name, util, plugin_folder)
         self.util = util
@@ -54,7 +54,7 @@ class Monitor(Container, Screensaver):
         self.current_screen = None
         self.monitor_util = MonitorUtil(util)
         self.padding = (3, 3, 3, 3)
-        self.icon_folder = os.path.join(os.getcwd(), SCREENSAVER, MONITOR, "images")
+        self.icon_folder = os.path.join(os.getcwd(), SCREENSAVER, "monitor", "images")
         icon_category = self.config.get(ICONS, {}).get(ICONS_CATEGORY, "line")
 
         cpu_icon = f"{CPU}-{icon_category}"

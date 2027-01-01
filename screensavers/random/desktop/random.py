@@ -18,9 +18,9 @@
 import logging
 from random import shuffle
 from screensaver.screensaver import Screensaver, PLUGIN_CONFIGURATION
-from util.config import VUMETER, SPECTRUM, RANDOM, SCREEN_INFO, FRAME_RATE
+from util.config import SCREEN_INFO, FRAME_RATE
 
-BUILTIN_VISUAL_SAVERS = [VUMETER, SPECTRUM]
+BUILTIN_VISUAL_SAVERS = ["peppymeter", "spectrum"]
 
 
 class Random(Screensaver):
@@ -33,7 +33,7 @@ class Random(Screensaver):
 
         :param util: utility object
         """
-        self.name = RANDOM
+        self.name = "random"
         self.util = util
         plugin_folder = type(self).__name__.lower()
         Screensaver.__init__(self, self.name, util, plugin_folder)
@@ -53,7 +53,7 @@ class Random(Screensaver):
             raw_names = [item.strip() for item in s.split(",") if item.strip()]
             candidates = []
             for name in raw_names:
-                if name == RANDOM:
+                if name == "random":
                     continue
                 if name in installed_ids:
                     candidates.append(name)
@@ -86,7 +86,7 @@ class Random(Screensaver):
         pm = getattr(self.util, "plugin_manager", None)
         if pm:
             for pid in pm.get_plugin_ids():
-                if pid != RANDOM:
+                if pid != "random":
                     installed.add(pid)
         return installed
 
@@ -145,7 +145,7 @@ class Random(Screensaver):
                 return a
             else:
                 self.cycle_num += 1
-                if self.current_saver_name == SPECTRUM:
+                if self.current_saver_name == "spectrum":
                     return self.current_saver.refresh()
                 else:
                     return self.current_saver.update()
@@ -181,7 +181,7 @@ class Random(Screensaver):
         self.current_saver_name = chosen_name
         self.current_saver = chosen_saver
 
-        if self.current_saver_name == VUMETER:
+        if self.current_saver_name == "peppymeter":
             self.current_saver_update_period = self.current_saver.random_meter_interval
         else:
             self.current_saver_update_period = self.current_saver.update_period

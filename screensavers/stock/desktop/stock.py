@@ -25,7 +25,7 @@ from ui.card.card import CHANGE_PERCENT, CHANGE_VALUE, ICON_LABEL, LABEL, Card, 
 from ui.container import Container
 from ui.component import Component
 from screensaver.screensaver import Screensaver, PLUGIN_CONFIGURATION
-from util.config import BACKGROUND, SCREEN_BGR_COLOR, STOCK
+from util.config import BACKGROUND, SCREEN_BGR_COLOR
 from itertools import cycle
 from screensaver.stock.desktop.stockutil import StockUtil
 
@@ -40,7 +40,7 @@ class Stock(Container, Screensaver):
         
         :param util: utility object
         """
-        self.name = STOCK
+        self.name = "stock"
         plugin_folder = type(self).__name__.lower() 
         Screensaver.__init__(self, self.name, util, plugin_folder)
         self.util = util
