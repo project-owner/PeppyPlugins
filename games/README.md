@@ -1,6 +1,6 @@
 # Peppy Player Game Plugins
 
-This folder contains self-contained interactive touch game plugins for [Peppy Player](https://github.com). Each subfolder represents a standalone game plugin that can be discovered locally or browsed, installed, updated, and removed directly from the Peppy Player **Config Web UI** (`Games` → `Plugin Manager`).
+This folder contains self-contained interactive touch game plugins for [Peppy Player](https://github.com). Each subfolder represents a standalone game plugin that can be discovered locally or browsed, installed, updated, and removed directly from the Peppy Player **Config Web UI** (`Plugins` → `Games` → `Plugin Manager`).
 
 ---
 
@@ -17,6 +17,8 @@ Every game plugin lives in its own lowercase directory (`<game-id>/`) and follow
 │   ├── __init__.py
 │   ├── <game-id>.py                # Pygame GameScreen subclass for Desktop & Web UI
 │   └── <game-id>util.py            # (Optional) Game logic, board state, or API utility
+├── web/
+│   └── config.js                   # (Optional) Custom configuration editor for Config Web UI
 ├── images/
 │   ├── <game-id>-line.svg          # Monochrome outline icon for the Games hub menu
 │   ├── <game-id>-original.svg      # Full-color vector icon
@@ -45,6 +47,7 @@ Every game plugin lives in its own lowercase directory (`<game-id>/`) and follow
 | **`desktop/<game-id>util.py`** | No | Helper module encapsulating game rules, puzzle generation, or external API calls (imported via `from game.<game-id>.desktop.<game-id>util import ...`). |
 | **`resources/labels-*.properties`** | Yes | Localized key-value label bundles. At minimum, `labels-en.properties` must define `name = ...` (hub & card title) and `description = ...` (card summary), plus any in-game button/status labels. |
 | **`images/<game-id>-line.svg`** | Yes | Vector icon rendered on the game selection button in Desktop UI and Classic Web UI. |
+| **`web/config.js`** | No | Custom JavaScript configuration editor mounted inside Config Web UI. Only games providing `web/config.js` appear in the **Games** sidebar menu. |
 | **`requirements.txt`** | No | Standard pip requirements file listing external Python packages installed automatically when the game is downloaded. |
 
 ---
@@ -73,7 +76,7 @@ python.dependencies = requests
 
 ## 4. How Games Appear in Plugin Manager
 
-In **Config Web UI** (`Games` → `Plugin Manager`), each game is rendered as a horizontal card divided into **Installed Plugins** (top) and **Available on GitHub** (bottom):
+In **Config Web UI** (`Plugins` → `Games` → `Plugin Manager`), each game is rendered as a horizontal card divided into **Installed Plugins** (top) and **Available on GitHub** (bottom). All installed game plugins automatically appear in the player's **Games** selection hub:
 
 ```text
 ┌──────────────┬──────────────────────────────────────────────────────┐
@@ -81,7 +84,7 @@ In **Config Web UI** (`Games` → `Plugin Manager`), each game is rendered as a 
 │  plugin.png  │  Localized description from labels-*.properties      │
 │  (100×100)   │  [dependency-chip]                                   │
 │              ├──────────────────────────────────────────────────────┤
-│              │  [Games Switch]              [Update]  [Delete / ⬇]  │
+│              │                                [Update]  [Delete / ⬇]│
 └──────────────┴──────────────────────────────────────────────────────┘
 ```
 
@@ -89,10 +92,9 @@ In **Config Web UI** (`Games` → `Plugin Manager`), each game is rendered as a 
 * **Title & Version**: Localized `name` from `resources/labels-<lang>.properties` alongside `version` from `[Plugin Metadata]`.
 * **Description**: Localized `description` summarizing the gameplay.
 * **Dependency Badges**: Chips listing external Python packages declared in `python.dependencies`.
-* **Games Switch** *(Installed Games)*: Toggles whether the game appears in the player's **Games** selection hub (`[games.menu]` in `config.txt`).
 * **Update Button** *(Installed Games)*: Appears automatically when the version in `PeppyPlugins/games/` is higher than the locally installed version. Preserves existing user settings in `game-config.txt`.
-* **Delete Button** *(Installed non-built-in Games)*: Removes the game folder, cleans up `[games.menu]`, exits the game screen if currently open, and refreshes the **Games** hub immediately.
-* **Install Button** *(Available on GitHub)*: Downloads the game into `game/<id>/`, installs any required Python dependencies, enables it in `[games.menu]`, and refreshes all active UIs immediately.
+* **Delete Button** *(Installed non-built-in Games)*: Removes the game folder, exits the game screen if currently open, and refreshes the **Games** hub immediately.
+* **Install Button** *(Available on GitHub)*: Downloads the game into `game/<id>/`, installs any required Python dependencies, and refreshes all active UIs immediately.
 
 ---
 
@@ -121,5 +123,5 @@ The `games/plugins.json` file holds a JSON array indexing all available game plu
 
 When adding or updating a game in `PeppyPlugins/games/`:
 1. Place the complete `<game-id>/` directory inside `games/`.
-2. Include a `100×100` `plugin.png` icon (or add a generator entry in `../create_icons.py` and run `python create_icons.py`).
+2. Include a `100×100` `plugin.png` icon (or add a generator entry in `games/create-icons.py` and run `python create-icons.py`).
 3. Add or update the game's entry in `games/plugins.json` with its `id`, `version`, localized `name` and `description`, and `dependencies`.

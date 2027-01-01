@@ -1,6 +1,6 @@
 # Peppy Player Screensaver Plugins
 
-This folder contains self-contained screensaver plugins for [Peppy Player](https://github.com). Each subfolder represents a standalone screensaver plugin that can be discovered locally or browsed, installed, updated, and removed directly from the Peppy Player **Config Web UI** (`Screensavers` → `Plugin Manager`).
+This folder contains self-contained screensaver plugins for [Peppy Player](https://github.com). Each subfolder represents a standalone screensaver plugin that can be discovered locally or browsed, installed, updated, and removed directly from the Peppy Player **Config Web UI** (`Plugins` → `Screensavers` → `Plugin Manager`).
 
 ---
 
@@ -41,7 +41,7 @@ Every screensaver plugin lives in its own lowercase directory (`<plugin-id>/`) a
 
 | File / Folder | Required | Description |
 | :--- | :---: | :--- |
-| **`screensaver-config.txt`** | Yes | INI-style configuration file containing `[Plugin Metadata]` (version, dependencies, WebSocket usage, built-in flag) and `[Plugin Configuration]` (user-editable settings shown in Config Web UI). |
+| **`screensaver-config.txt`** | Yes | INI-style configuration file containing `[Plugin Metadata]` (version, runtime flags, dependencies, WebSocket usage, built-in flag) and `[Plugin Configuration]` (user-editable settings shown in Config Web UI). |
 | **`plugin.png`** | Yes | `100×100` pixel PNG thumbnail displayed on the left side of the plugin card in **Plugin Manager**. |
 | **`desktop/<plugin-id>.py`** | Yes | Python module implementing the Pygame screensaver class (`<PluginId>`, e.g. `Clock`, `PeppyMeter`). Inherits from `Screensaver` and implements `start()`, `update()`, `refresh()`, and `stop()`. |
 | **`resources/labels-*.properties`** | Yes | Localized key-value label bundles. At minimum, `labels-en.properties` must define `name = ...` (menu & card title) and `description = ...` (card summary). |
@@ -62,6 +62,13 @@ version = 1.0.0
 author = Peppy Player
 built.in = False
 use.websocket = False
+internally.refreshed = False
+requires.internet = True
+show.in.info.popup = False
+info.popup.order = 100
+pass.song.info = False
+excluded.modes =
+startup.usage.flag =
 python.dependencies = requests
 
 [Plugin Configuration]
@@ -72,6 +79,13 @@ update.period = 60
 * **`author`**: Plugin creator name.
 * **`built.in`**: `True` for core bundled screensavers (`clock`, `slideshow`, `peppymeter`, `spectrum`) that cannot be deleted; `False` for downloadable plugins.
 * **`use.websocket`**: `True` if the screensaver pushes live JSON frames to Classic Web UI over `/ws`.
+* **`internally.refreshed`**: `True` for visualizers (`peppymeter`, `spectrum`) that drive their own high-FPS refresh loop directly instead of relying on the dispatcher's periodic timer.
+* **`requires.internet`**: `True` if the screensaver requires an active internet connection (automatically disabled in offline mode).
+* **`show.in.info.popup`**: `True` to include this screensaver in the Player screen's Info Popup menu when installed.
+* **`info.popup.order`**: Integer controlling the sort order of items inside the Player Info Popup (lower numbers appear first, e.g., `1` for `clock`, `2` for `peppyweather`, `3` for `lyrics`).
+* **`pass.song.info`**: `True` to pass the current track/title (`state.album`) to the screensaver when launched from the Player Info Popup (used by `lyrics`).
+* **`excluded.modes`**: Comma-separated player modes where this screensaver should be hidden from the Info Popup (e.g., `archive, podcasts, audiobooks, ya-streams`).
+* **`startup.usage.flag`**: Optional key in `[usage]` of `config.txt` (e.g., `vu.meter`, `spectrum`) that pre-initializes the screensaver at startup when enabled.
 * **`python.dependencies`**: Comma-separated PyPI package names (for example `requests`, `beautifulsoup4`, `psutil`) that Peppy verifies and installs via `pip` during plugin installation.
 * **`[Plugin Configuration]`** *(and any additional custom sections)*: Key-value settings edited by the user in Config Web UI and read at runtime by the plugin.
 
@@ -79,7 +93,7 @@ update.period = 60
 
 ## 4. How Plugins Appear in Plugin Manager
 
-In **Config Web UI** (`Screensavers` → `Plugin Manager`), each plugin is rendered as a horizontal card divided into **Installed Plugins** (top) and **Available on GitHub** (bottom):
+In **Config Web UI** (`Plugins` → `Screensavers` → `Plugin Manager`), each plugin is rendered as a horizontal card divided into **Installed Plugins** (top) and **Available on GitHub** (bottom). All installed screensaver plugins are automatically active in the player's **Screensavers** menu:
 
 ```text
 ┌──────────────┬──────────────────────────────────────────────────────┐
@@ -87,7 +101,7 @@ In **Config Web UI** (`Screensavers` → `Plugin Manager`), each plugin is rende
 │  plugin.png  │  Localized description from labels-*.properties      │
 │  (100×100)   │  [dependency-chip]                                   │
 │              ├──────────────────────────────────────────────────────┤
-│              │  [Menu Switch]               [Update]  [Delete / ⬇]  │
+│              │                                [Update]  [Delete / ⬇]│
 └──────────────┴──────────────────────────────────────────────────────┘
 ```
 
@@ -95,16 +109,15 @@ In **Config Web UI** (`Screensavers` → `Plugin Manager`), each plugin is rende
 * **Title & Version**: Localized `name` from `resources/labels-<lang>.properties` alongside `version` from `[Plugin Metadata]`.
 * **Description**: Localized `description` explaining what the screensaver displays.
 * **Dependency Badges**: Chips listing external Python packages declared in `python.dependencies` (such as `requests` or `psutil`) so users know what packages will be installed.
-* **Menu Switch** *(Installed Plugins)*: Toggles whether the screensaver appears in the player's **Screensavers** selection menu (`[screensaver.menu]` in `config.txt`).
 * **Update Button** *(Installed Plugins)*: Appears automatically when the version in `PeppyPlugins` is higher than the locally installed version. Preserves existing user settings in `screensaver-config.txt`.
-* **Delete Button** *(Installed non-built-in Plugins)*: Removes the plugin folder, cleans up menu entries, and stops the screensaver gracefully if it is currently running.
-* **Install Button** *(Available on GitHub)*: Downloads the plugin into `screensaver/<id>/`, installs any required Python dependencies, enables it in the menu, and refreshes all active UIs immediately.
+* **Delete Button** *(Installed non-built-in Plugins)*: Removes the plugin folder, refreshes the menu, and stops the screensaver gracefully if it is currently running.
+* **Install Button** *(Available on GitHub)*: Downloads the plugin into `screensaver/<id>/`, installs any required Python dependencies, and refreshes all active UIs immediately.
 
 ---
 
 ## 5. Catalog Index (`plugins.json`)
 
-The root `plugins.json` file indexes all available screensaver plugins for fast catalog browsing in **Plugin Manager**:
+The `screensavers/plugins.json` file indexes all available screensaver plugins for fast catalog browsing in **Plugin Manager**:
 
 ```json
 {
@@ -129,5 +142,5 @@ The root `plugins.json` file indexes all available screensaver plugins for fast 
 
 When adding or updating a plugin in `PeppyPlugins/screensavers/`:
 1. Place the complete `<plugin-id>/` directory inside `screensavers/`.
-2. Include a `100×100` `plugin.png` icon (or add a generator entry in `create_icons.py` and run `python create_icons.py`).
-3. Update `plugins.json` with the plugin's `id`, `version`, localized `name` and `description`, and `dependencies`.
+2. Include a `100×100` `plugin.png` icon (or add a generator entry in `screensavers/create-icons.py` and run `python create-icons.py`).
+3. Update `screensavers/plugins.json` with the plugin's `id`, `version`, localized `name` and `description`, and `dependencies`.
