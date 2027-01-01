@@ -2,8 +2,8 @@ import math
 import os
 from PIL import Image, ImageDraw
 
-SIZE = 200
-SCALE = 2
+SIZE = 100
+SCALE = 4
 W = SIZE * SCALE
 H = SIZE * SCALE
 
