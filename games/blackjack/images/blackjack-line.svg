@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="256px" height="256px" viewBox="0 0 256 256" enable-background="new 0 0 256 256" xml:space="preserve">
+<defs>
+	<linearGradient id="gradient" gradientUnits="userSpaceOnUse" x1="0" y1="256" x2="0" y2="0">
+		<stop offset="0%" style="stop-color:#404040;stop-opacity:1" />
+		<stop offset="100%" style="stop-color:#A0A0A0;stop-opacity:1" />
+	</linearGradient>
+</defs>
+
+<!-- Full-Size Back Card (98..228, y: 28..206, 130x178 in #808080) -->
+<path fill="none" stroke="#808080" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round" d="
+	M 98 48 V 42 A 14 14 0 0 1 112 28 H 214 A 14 14 0 0 1 228 42 V 192 A 14 14 0 0 1 214 206 H 158" />
+
+<!-- Two Vertically Aligned Diamond Pips on Back Card (x=193, y=82 & y=152) -->
+<polygon points="193,64 209,82 193,100 177,82" fill="#808080" />
+<polygon points="193,134 209,152 193,170 177,152" fill="#808080" />
+
+<!-- Full-Size Front Card (28..158, y: 50..228, 130x178 in #C0C0C0) -->
+<rect x="28" y="50" width="130" height="178" rx="14" fill="none" stroke="#C0C0C0" stroke-width="7.2" stroke-linejoin="round" />
+
+<!-- Top-Left "A" -->
+<path fill="none" stroke="#C0C0C0" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" d="
+	M 46 90 L 56 66 L 66 90 M 49 83 H 63" />
+
+<!-- Centered Spade Pip -->
+<path fill="#C0C0C0" d="
+	M 93 110
+	C 93 110, 66 132, 66 148
+	C 66 159, 75 165, 84 165
+	C 88 165, 91 163, 93 160
+	C 95 163, 98 165, 102 165
+	C 111 165, 120 159, 120 148
+	C 120 132, 93 110, 93 110 Z" />
+<path fill="#C0C0C0" d="M 90 158 L 83 178 H 103 L 96 158 Z" />
+</svg>

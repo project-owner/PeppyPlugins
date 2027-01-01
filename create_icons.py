@@ -155,7 +155,6 @@ def draw_lyrics():
     d.rectangle((311, 138, 324, 271), fill=(80, 240, 225))
     d.polygon(((311, 138), (354, 155), (354, 177), (311, 160)), fill=(80, 240, 225))
     return img
-
 def draw_pexels():
     img = diagonal_gradient((22, 162, 136), (8, 52, 48))
     d = ImageDraw.Draw(img)
@@ -184,7 +183,7 @@ def draw_horoscope():
     cx, cy = W // 2, H // 2
     d.ellipse((cx - 135, cy - 135, cx + 135, cy + 135), outline=(245, 200, 85), width=5)
     d.ellipse((cx - 95, cy - 95, cx + 95, cy + 95), outline=(150, 130, 235), width=3)
-    pts = []
+    pts = list()
     for i in range(16):
         ang = math.radians(i * 22.5 - 90)
         rad = 115 if i % 2 == 0 else 44
@@ -254,27 +253,111 @@ GENERATORS = {
     "news": draw_news,
     "random": draw_random,
 }
+def draw_sudoku():
+    img = diagonal_gradient((38, 86, 145), (12, 26, 52))
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle((64, 64, 336, 336), radius=18, fill=(245, 248, 252))
+    cell = 252 // 3
+    for i in range(1, 3):
+        p = 74 + i * cell
+        d.line((p, 74, p, 326), fill=(38, 86, 145), width=6)
+        d.line((74, p, 326, p), fill=(38, 86, 145), width=6)
+    highlights = ((0, 0, (255, 195, 65)), (1, 1, (75, 195, 240)), (2, 2, (85, 215, 145)))
+    for r, c, col in highlights:
+        x0, y0 = 82 + c * cell, 82 + r * cell
+        d.rounded_rectangle((x0, y0, x0 + cell - 16, y0 + cell - 16), radius=10, fill=col)
+    return img
+
+def draw_puzzle():
+    img = diagonal_gradient((26, 132, 118), (10, 44, 46))
+    d = ImageDraw.Draw(img)
+    colors = ((255, 110, 95), (75, 195, 245), (255, 200, 70))
+    coords = ((64, 64), (206, 64), (64, 206))
+    for idx, (x0, y0) in enumerate(coords):
+        d.rounded_rectangle((x0, y0, x0 + 130, y0 + 130), radius=18, fill=colors[idx])
+    d.rounded_rectangle((206, 206, 336, 336), radius=18, outline=(120, 210, 195), width=5)
+    return img
+
+def draw_blackjack():
+    img = diagonal_gradient((24, 112, 68), (10, 42, 28))
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle((78, 72, 242, 292), radius=20, fill=(235, 240, 245))
+    d.rounded_rectangle((158, 108, 322, 328), radius=20, fill=(255, 255, 255), outline=(30, 30, 35), width=4)
+    cx, cy = 240, 218
+    d.polygon(((cx, cy - 48), (cx + 38, cy), (cx, cy + 48), (cx - 38, cy)), fill=(215, 42, 48))
+    return img
+
+def draw_chesspuzzles():
+    img = diagonal_gradient((82, 58, 138), (22, 16, 44))
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle((64, 64, 336, 336), radius=20, fill=(235, 228, 245))
+    sq = 252 // 4
+    for r in range(4):
+        for c in range(4):
+            col = (245, 242, 250) if (r + c) % 2 == 0 else (74, 54, 125)
+            x0, y0 = 74 + c * sq, 74 + r * sq
+            d.rectangle((x0, y0, x0 + sq, y0 + sq), fill=col)
+    d.ellipse((156, 146, 244, 234), fill=(255, 200, 65), outline=(35, 25, 65), width=6)
+    return img
+
+def draw_minesweeper():
+    img = diagonal_gradient((64, 72, 92), (18, 22, 32))
+    d = ImageDraw.Draw(img)
+    cx, cy = W // 2, H // 2
+    for deg in range(0, 180, 45):
+        ang = math.radians(deg)
+        d.line((cx - math.cos(ang) * 115, cy - math.sin(ang) * 115,
+                cx + math.cos(ang) * 115, cy + math.sin(ang) * 115), fill=(215, 225, 235), width=14)
+    d.ellipse((cx - 74, cy - 74, cx + 74, cy + 74), fill=(30, 34, 44), outline=(255, 95, 85), width=8)
+    d.ellipse((cx - 34, cy - 38, cx - 10, cy - 14), fill=(255, 255, 255))
+    return img
+
+def draw_trivia():
+    img = diagonal_gradient((185, 78, 42), (72, 24, 18))
+    d = ImageDraw.Draw(img)
+    cx, cy = W // 2, H // 2
+    d.ellipse((cx - 125, cy - 125, cx + 125, cy + 125), fill=(255, 210, 70))
+    d.arc((cx - 52, cy - 82, cx + 52, cy + 12), start=190, end=65, fill=(48, 24, 18), width=22)
+    d.line((cx + 8, cy + 6, cx + 8, cy + 46), fill=(48, 24, 18), width=22)
+    d.ellipse((cx - 12, cy + 64, cx + 24, cy + 100), fill=(48, 24, 18))
+    return img
+
+GAME_GENERATORS = {
+    "sudoku": draw_sudoku,
+    "puzzle": draw_puzzle,
+    "blackjack": draw_blackjack,
+    "chesspuzzles": draw_chesspuzzles,
+    "minesweeper": draw_minesweeper,
+    "trivia": draw_trivia,
+}
 
 def main():
     repo_root = os.path.dirname(os.path.abspath(__file__))
-    plugins_saver_dir = os.path.join(repo_root, "screensavers")
-    peppy_saver_dir = os.path.join(os.path.dirname(repo_root), "Peppy", "screensaver")
+    peppy_root = os.path.join(os.path.dirname(repo_root), "Peppy")
 
-    for pid, fn in GENERATORS.items():
-        hi_res = fn()
-        icon = hi_res.resize((SIZE, SIZE), Image.Resampling.LANCZOS)
+    batches = (
+        ("screensavers", "screensaver", GENERATORS),
+        ("games", "game", GAME_GENERATORS),
+    )
 
-        repo_dir = os.path.join(plugins_saver_dir, pid)
-        if os.path.isdir(repo_dir):
-            repo_out = os.path.join(repo_dir, "plugin.png")
-            icon.save(repo_out, "PNG")
-            print(f"Saved {repo_out}")
+    for repo_cat, local_cat, gen_map in batches:
+        plugins_dir = os.path.join(repo_root, repo_cat)
+        peppy_dir = os.path.join(peppy_root, local_cat)
+        for pid, fn in gen_map.items():
+            hi_res = fn()
+            icon = hi_res.resize((SIZE, SIZE), Image.Resampling.LANCZOS)
 
-        local_dir = os.path.join(peppy_saver_dir, pid)
-        if os.path.isdir(local_dir):
-            out_path = os.path.join(local_dir, "plugin.png")
-            icon.save(out_path, "PNG")
-            print(f"Saved {out_path}")
+            repo_target = os.path.join(plugins_dir, pid)
+            if os.path.isdir(repo_target):
+                repo_out = os.path.join(repo_target, "plugin.png")
+                icon.save(repo_out, "PNG")
+                print(f"Saved {repo_out}")
+
+            local_target = os.path.join(peppy_dir, pid)
+            if os.path.isdir(local_target):
+                out_path = os.path.join(local_target, "plugin.png")
+                icon.save(out_path, "PNG")
+                print(f"Saved {out_path}")
 
 if __name__ == "__main__":
     main()

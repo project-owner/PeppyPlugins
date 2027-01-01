@@ -1,0 +1,6 @@
+[Plugin Metadata]
+version = 1.0.0
+author = Peppy Player
+built.in = False
+
+[Plugin Configuration]

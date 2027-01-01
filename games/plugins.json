@@ -1,0 +1,172 @@
+[
+  {
+    "id": "sudoku",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "cs": "Sudoku",
+      "nl": "Sudoku",
+      "en": "Sudoku",
+      "fr": "Sudoku",
+      "de": "Sudoku",
+      "it": "Sudoku",
+      "pl": "Sudoku",
+      "ru": "Судоку",
+      "es": "Sudoku"
+    },
+    "description": {
+      "en": "Classic 9x9 logic number puzzle with three difficulty levels",
+      "cs": "Klasická logická číselná hra 9x9 se třemi úrovněmi obtížnosti",
+      "nl": "Klassieke 9x9 cijferpuzzel met drie moeilijkheidsgraden",
+      "fr": "Casse-tête numérique classique 9x9 avec trois niveaux de difficulté",
+      "de": "Klassisches 9x9-Zahlenrätsel mit drei Schwierigkeitsstufen",
+      "it": "Classico rompicapo numerico 9x9 con tre livelli di difficoltà",
+      "pl": "Klasyczna łamigłówka liczbowa 9x9 z trzema poziomami trudności",
+      "ru": "Классическая числовая головоломка 9x9 с тремя уровнями сложности",
+      "es": "Clásico rompecabezas numérico 9x9 con tres niveles de dificultad"
+    },
+    "dependencies": []
+  },
+  {
+    "id": "chesspuzzles",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "cs": "Chesspuzzles",
+      "nl": "Chesspuzzles",
+      "en": "Chesspuzzles",
+      "fr": "Chesspuzzles",
+      "de": "Chesspuzzles",
+      "it": "Chesspuzzles",
+      "pl": "Chesspuzzles",
+      "ru": "Chesspuzzles",
+      "es": "Chesspuzzles"
+    },
+    "description": {
+      "en": "Daily and tactical mate-in-1/2/3 chess puzzles from Lichess",
+      "cs": "Denní a taktické šachové úlohy mat 1-3 tahy z Lichess",
+      "nl": "Dagelijkse en tactische schaakpuzzels van Lichess",
+      "fr": "Problèmes d'échecs tactiques et quotidiens depuis Lichess",
+      "de": "Tägliche und taktische Schachrätsel von Lichess",
+      "it": "Puzzle di scacchi tattici e giornalieri da Lichess",
+      "pl": "Codzienne i taktyczne zadania szachowe z Lichess",
+      "ru": "Ежедневные и тактические шахматные задачи с Lichess",
+      "es": "Problemas de ajedrez tácticos y diarios desde Lichess"
+    },
+    "dependencies": []
+  },
+  {
+    "id": "trivia",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "cs": "Kvíz",
+      "nl": "Trivia",
+      "en": "Trivia",
+      "fr": "Quiz",
+      "de": "Quiz",
+      "it": "Quiz",
+      "pl": "Quiz",
+      "ru": "Викторина",
+      "es": "Trivia"
+    },
+    "description": {
+      "en": "Multilingual multiple-choice trivia quiz across 9 categories",
+      "cs": "Vícejazyčný vědomostní kvíz v 9 kategoriích",
+      "nl": "Meertalige trivia-quiz in 9 categorieën",
+      "fr": "Quiz de culture générale multilingue en 9 catégories",
+      "de": "Mehrsprachiges Trivia-Quiz aus 9 Kategorien",
+      "it": "Quiz multilingue a risposta multipla in 9 categorie",
+      "pl": "Wielojęzyczny quiz wiedzy z 9 kategorii",
+      "ru": "Мультиязычная викторина по 9 категориям знаний",
+      "es": "Cuestionario multilingüe de trivia en 9 categorías"
+    },
+    "dependencies": [
+      "requests"
+    ]
+  },
+  {
+    "id": "minesweeper",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "cs": "Hledání min",
+      "nl": "Mijnenveger",
+      "en": "Minesweeper",
+      "fr": "Démineur",
+      "de": "Minesweeper",
+      "it": "Campo minato",
+      "pl": "Saper",
+      "ru": "Сапёр",
+      "es": "Buscaminas"
+    },
+    "description": {
+      "en": "Classic touch Minesweeper with Dig/Flag modes and 3 grid sizes",
+      "cs": "Klasické Hledání min s režimy kopání a vlajek",
+      "nl": "Klassieke Mijnenveger met graaf- en vlagmodus",
+      "fr": "Démineur tactile classique avec modes creuser et drapeau",
+      "de": "Klassischer Minesweeper mit Graben- und Flaggenmodus",
+      "it": "Classico Campo Minato touch con modalità scavo e bandiera",
+      "pl": "Klasyczny Saper dotykowy z trybem kopania i flagowania",
+      "ru": "Классический Сапёр с режимами открытия и флажков",
+      "es": "Clásico Buscaminas táctil con modos cavar y bandera"
+    },
+    "dependencies": []
+  },
+  {
+    "id": "blackjack",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "cs": "Blackjack",
+      "nl": "Blackjack",
+      "en": "Blackjack",
+      "fr": "Blackjack",
+      "de": "Blackjack",
+      "it": "Blackjack",
+      "pl": "Blackjack",
+      "ru": "Блэкджек",
+      "es": "Blackjack"
+    },
+    "description": {
+      "en": "Classic 6-deck Blackjack card game with Hit, Stand, and Double",
+      "cs": "Klasická karetní hra Blackjack se 6 balíčky karet",
+      "nl": "Klassiek Blackjack kaartspel met 6 kaartspellen",
+      "fr": "Jeu de cartes Blackjack classique à 6 jeux",
+      "de": "Klassisches Blackjack-Kartenspiel mit 6 Kartendecks",
+      "it": "Classico gioco di carte Blackjack a 6 mazzi",
+      "pl": "Klasyczna gra karciana Blackjack z 6 taliami",
+      "ru": "Классический карточный Блэкджек на 6 колод",
+      "es": "Clásico juego de cartas Blackjack de 6 barajas"
+    },
+    "dependencies": []
+  },
+  {
+    "id": "puzzle",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "cs": "Hlavolam",
+      "nl": "Puzzel",
+      "en": "Puzzle",
+      "fr": "Puzzle",
+      "de": "Puzzle",
+      "it": "Puzzle",
+      "pl": "Układanka",
+      "ru": "Пазл",
+      "es": "Rompecabezas"
+    },
+    "description": {
+      "en": "Sliding picture puzzle with touch drag and live image preview",
+      "cs": "Posuvný obrázkový hlavolam s ovládáním dotykem a náhledem",
+      "nl": "Schuifpuzzel met aanraakbediening en live voorbeeld",
+      "fr": "Taquin illustré avec glissement tactile et aperçu en direct",
+      "de": "Schiebepuzzle mit Touch-Steuerung und Live-Vorschau",
+      "it": "Puzzle scorrevole illustrato con trascinamento touch e anteprima",
+      "pl": "Układanka przesuwna z obsługą dotyku i podglądem obrazu",
+      "ru": "Пятнашки с картинками, плавным перетаскиванием и предпросмотром",
+      "es": "Rompecabezas deslizante con arrastre táctil y vista previa"
+    },
+    "dependencies": []
+  }
+]

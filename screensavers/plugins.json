@@ -1,0 +1,391 @@
+[
+  {
+    "id": "clock",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "cs": "Hodiny",
+      "nl": "Klok",
+      "en": "Clock",
+      "fr": "Horloge",
+      "de": "Uhr",
+      "it": "Orologio",
+      "pl": "Zegar",
+      "ru": "Часы",
+      "es": "Reloj"
+    },
+    "description": {
+      "cs": "Digitální a obrázkový spořič obrazovky s hodinami",
+      "nl": "Digitale en op afbeeldingen gebaseerde klokschermbeveiliging",
+      "en": "Digital and image-based clock screensaver",
+      "fr": "Économiseur d'écran d'horloge numérique et graphique",
+      "de": "Digitaler und bildbasierter Uhr-Bildschirmschoner",
+      "it": "Salvaschermo con orologio digitale e basato su immagini",
+      "pl": "Cyfrowy i obrazkowy wygaszacz ekranu z zegarem",
+      "ru": "Цифровая и графическая экранная заставка с часами",
+      "es": "Salvapantallas de reloj digital y basado en imágenes"
+    },
+    "dependencies": [],
+    "previewUrl": "https://https://githubusercontent.com/project-owner/PeppyPlugins/main/screensavers/clock/plugin.png"
+  },
+  {
+    "id": "horoscope",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "cs": "Horoskop",
+      "nl": "Horoscoop",
+      "en": "Horoscope",
+      "fr": "Horoscope",
+      "de": "Horoskop",
+      "it": "Oroscopo",
+      "pl": "Horoskop",
+      "ru": "Гороскоп",
+      "es": "Horóscopo"
+    },
+    "description": {
+      "cs": "Denní horoskop pro všechna znamení zvěrokruhu",
+      "nl": "Dagelijkse horoscoop voor alle sterrenbeelden",
+      "en": "Daily horoscope screensaver for all zodiac signs",
+      "fr": "Économiseur d'écran horoscope quotidien",
+      "de": "Täglicher Horoskop-Bildschirmschoner",
+      "it": "Salvaschermo oroscopo giornaliero",
+      "pl": "Wygaszacz ekranu z codziennym horoskopem",
+      "ru": "Ежедневный гороскоп для всех знаков зодиака",
+      "es": "Salvapantallas de horóscopo diario"
+    },
+    "dependencies": [],
+    "previewUrl": "https://https://githubusercontent.com/project-owner/PeppyPlugins/main/screensavers/horoscope/plugin.png"
+  },
+  {
+    "id": "logo",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "cs": "Logo",
+      "nl": "Logo",
+      "en": "Logo",
+      "fr": "Logo",
+      "de": "Logo",
+      "it": "Logo",
+      "pl": "Logo",
+      "ru": "Логотип",
+      "es": "Logotipo"
+    },
+    "description": {
+      "cs": "Zobrazuje logo stanice nebo obal alba",
+      "nl": "Toont het zenderlogo of de albumhoes",
+      "en": "Displays current station logo or album art",
+      "fr": "Affiche le logo de la station ou la pochette d'album",
+      "de": "Zeigt das Senderlogo oder Albumcover an",
+      "it": "Mostra il logo della stazione o la copertina dell'album",
+      "pl": "Wyświetla logo stacji lub okładkę albumu",
+      "ru": "Отображает логотип станции или обложку альбома",
+      "es": "Muestra el logotipo de la emisora o la carátula del álbum"
+    },
+    "dependencies": [],
+    "previewUrl": "https://https://githubusercontent.com/project-owner/PeppyPlugins/main/screensavers/logo/plugin.png"
+  },
+  {
+    "id": "lyrics",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "cs": "Text písně",
+      "nl": "Songtekst",
+      "en": "Lyrics",
+      "fr": "Paroles",
+      "de": "Liedtext",
+      "it": "Testo",
+      "pl": "Tekst piosenki",
+      "ru": "Текст песни",
+      "es": "Letra"
+    },
+    "description": {
+      "cs": "Zobrazuje text aktuálně přehrávané skladby",
+      "nl": "Toont de songtekst van het huidige nummer",
+      "en": "Displays song lyrics for the currently playing track",
+      "fr": "Affiche les paroles de la chanson en cours de lecture",
+      "de": "Zeigt den Liedtext des aktuell gespielten Titels an",
+      "it": "Mostra il testo del brano in riproduzione",
+      "pl": "Wyświetla tekst aktualnie odtwarzanego utworu",
+      "ru": "Отображает текст текущей композиции",
+      "es": "Muestra la letra de la canción en reproducción"
+    },
+    "dependencies": [],
+    "previewUrl": "https://https://githubusercontent.com/project-owner/PeppyPlugins/main/screensavers/lyrics/plugin.png"
+  },
+  {
+    "id": "monitor",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "cs": "Monitor",
+      "nl": "Monitor",
+      "en": "Monitor",
+      "fr": "Moniteur",
+      "de": "Monitor",
+      "it": "Monitor",
+      "pl": "Monitor",
+      "ru": "Монитор",
+      "es": "Monitor"
+    },
+    "description": {
+      "cs": "Zobrazuje využití CPU, paměti, disků a přehrávače",
+      "nl": "Toont CPU-, geheugen-, schijf- en spelerstatistieken",
+      "en": "Displays system CPU, memory, disk, and player metrics",
+      "fr": "Affiche l'utilisation du processeur, de la mémoire et des disques",
+      "de": "Zeigt CPU-, Speicher-, Festplatten- und Player-Auslastung an",
+      "it": "Mostra le statistiche di CPU, memoria, dischi e lettore",
+      "pl": "Wyświetla użycie procesora, pamięci, dysków i odtwarzacza",
+      "ru": "Отображает загрузку процессора, памяти, дисков и плеера",
+      "es": "Muestra el uso de CPU, memoria, discos y reproductor"
+    },
+    "dependencies": [
+      "psutil>=5.9.0"
+    ],
+    "previewUrl": "https://https://githubusercontent.com/project-owner/PeppyPlugins/main/screensavers/monitor/plugin.png"
+  },
+  {
+    "id": "news",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "cs": "Zprávy",
+      "nl": "Nieuws",
+      "en": "News",
+      "fr": "Actualités",
+      "de": "Nachrichten",
+      "it": "Notizie",
+      "pl": "Wiadomości",
+      "ru": "Новости",
+      "es": "Noticias"
+    },
+    "description": {
+      "cs": "3D Matrix spořič obrazovky s RSS zprávami",
+      "nl": "3D Matrix RSS-nieuwsschermbeveiliging",
+      "en": "3D Matrix digital rain RSS news screensaver",
+      "fr": "Économiseur d'écran d'actualités RSS Matrix 3D",
+      "de": "3D-Matrix-RSS-Nachrichten-Bildschirmschoner",
+      "it": "Salvaschermo notizie RSS Matrix 3D",
+      "pl": "Wygaszacz ekranu z wiadomościami RSS 3D Matrix",
+      "ru": "3D-заставка новостей RSS в стиле Матрицы",
+      "es": "Salvapantallas de noticias RSS Matrix 3D"
+    },
+    "dependencies": [],
+    "previewUrl": "https://https://githubusercontent.com/project-owner/PeppyPlugins/main/screensavers/news/plugin.png"
+  },
+  {
+    "id": "peppymeter",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "cs": "VU metr",
+      "nl": "VU-meter",
+      "en": "VU Meter",
+      "fr": "VU-mètre",
+      "de": "VU-Meter",
+      "it": "VU Meter",
+      "pl": "Wskaźnik VU",
+      "ru": "Индикатор уровня",
+      "es": "Medidor VU"
+    },
+    "description": {
+      "cs": "Analogové a digitální VU metry reagující na zvuk",
+      "nl": "Analoge en digitale audiogestuurde VU-meters",
+      "en": "Audio-reactive analog and linear VU meters",
+      "fr": "VU-mètres analogiques et linéaires réagissant au son",
+      "de": "Audioreaktive analoge und lineare VU-Meter",
+      "it": "VU meter analogici e lineari reattivi all'audio",
+      "pl": "Analogowe i liniowe wskaźniki VU reagujące na dźwięk",
+      "ru": "Аналоговые и линейные индикаторы уровня сигнала",
+      "es": "Medidores VU analógicos y lineales reactivos al audio"
+    },
+    "dependencies": [
+      "numpy"
+    ],
+    "previewUrl": "https://https://githubusercontent.com/project-owner/PeppyPlugins/main/screensavers/peppymeter/plugin.png"
+  },
+  {
+    "id": "peppyweather",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "cs": "Počasí",
+      "nl": "Weer",
+      "en": "Weather",
+      "fr": "Météo",
+      "de": "Wetter",
+      "it": "Meteo",
+      "pl": "Pogoda",
+      "ru": "Погода",
+      "es": "Clima"
+    },
+    "description": {
+      "cs": "Aktuální počasí a 6denní předpověď",
+      "nl": "Actueel weer en 6-daagse weersverwachting",
+      "en": "Current weather conditions and 6-day forecast",
+      "fr": "Météo actuelle et prévisions sur 6 jours",
+      "de": "Aktuelles Wetter und 6-Tage-Vorhersage",
+      "it": "Condizioni meteo attuali e previsioni a 6 giorni",
+      "pl": "Aktualna pogoda i prognoza na 6 dni",
+      "ru": "Текущая погода и прогноз на 6 дней",
+      "es": "Clima actual y pronóstico de 6 días"
+    },
+    "dependencies": [
+      "requests"
+    ],
+    "previewUrl": "https://https://githubusercontent.com/project-owner/PeppyPlugins/main/screensavers/peppyweather/plugin.png"
+  },
+  {
+    "id": "pexels",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "cs": "Pexels",
+      "nl": "Pexels",
+      "en": "Pexels",
+      "fr": "Pexels",
+      "de": "Pexels",
+      "it": "Pexels",
+      "pl": "Pexels",
+      "ru": "Pexels",
+      "es": "Pexels"
+    },
+    "description": {
+      "cs": "Prezentace fotografií ze služby Pexels",
+      "nl": "Fotodiavoorstelling van Pexels",
+      "en": "Curated photography slideshow powered by Pexels",
+      "fr": "Diaporama de photos proposé par Pexels",
+      "de": "Foto-Diashow von Pexels",
+      "it": "Presentazione fotografica offerta da Pexels",
+      "pl": "Pokaz slajdów zdjęć z serwisu Pexels",
+      "ru": "Слайд-шоу фотографий из сервиса Pexels",
+      "es": "Presentación de fotografías de Pexels"
+    },
+    "dependencies": [
+      "requests"
+    ],
+    "previewUrl": "https://https://githubusercontent.com/project-owner/PeppyPlugins/main/screensavers/pexels/plugin.png"
+  },
+  {
+    "id": "random",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "cs": "Náhodný",
+      "nl": "Willekeurig",
+      "en": "Random",
+      "fr": "Aléatoire",
+      "de": "Zufällig",
+      "it": "Casuale",
+      "pl": "Losowy",
+      "ru": "Случайный",
+      "es": "Aleatorio"
+    },
+    "description": {
+      "cs": "Střídá nainstalované spořiče obrazovky v náhodném pořadí",
+      "nl": "Wisselt geïnstalleerde schermbeveiligingen in willekeurige volgorde af",
+      "en": "Cycles through installed screensavers in random order",
+      "fr": "Alterne les économiseurs d'écran installés dans un ordre aléatoire",
+      "de": "Wechselt installierte Bildschirmschoner in zufälliger Reihenfolge",
+      "it": "Alterna i salvaschermi installati in ordine casuale",
+      "pl": "Przełącza zainstalowane wygaszacze ekranu w kolejności losowej",
+      "ru": "Показывает установленные заставки в случайном порядке",
+      "es": "Alterna los salvapantallas instalados en orden aleatorio"
+    },
+    "dependencies": [],
+    "previewUrl": "https://https://githubusercontent.com/project-owner/PeppyPlugins/main/screensavers/random/plugin.png"
+  },
+  {
+    "id": "slideshow",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "cs": "Prezentace",
+      "nl": "Diavoorstelling",
+      "en": "Slideshow",
+      "fr": "Diaporama",
+      "de": "Diashow",
+      "it": "Presentazione",
+      "pl": "Pokaz slajdów",
+      "ru": "Слайд-шоу",
+      "es": "Presentación"
+    },
+    "description": {
+      "cs": "Prezentace obrázků ze složky nebo obalů alb",
+      "nl": "Diavoorstelling van afbeeldingen of albumhoezen",
+      "en": "Displays an image slideshow from a folder or album art",
+      "fr": "Affiche un diaporama d'images ou de pochettes d'album",
+      "de": "Zeigt eine Bild-Diashow aus einem Ordner oder Albumcover",
+      "it": "Mostra una presentazione di immagini o copertine album",
+      "pl": "Wyświetla pokaz slajdów z folderu lub okładek albumów",
+      "ru": "Показывает слайд-шоу изображений из папки или обложек альбомов",
+      "es": "Muestra una presentación de imágenes o carátulas de álbum"
+    },
+    "dependencies": [],
+    "previewUrl": "https://https://githubusercontent.com/project-owner/PeppyPlugins/main/screensavers/slideshow/plugin.png"
+  },
+  {
+    "id": "spectrum",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "cs": "Spektrum",
+      "nl": "Spectrum",
+      "en": "Spectrum",
+      "fr": "Spectre",
+      "de": "Spektrum",
+      "it": "Spettro",
+      "pl": "Widmo",
+      "ru": "Спектр",
+      "es": "Espectro"
+    },
+    "description": {
+      "cs": "Grafický spektrální analyzátor zvuku",
+      "nl": "Grafische audiospectrumanalyzer",
+      "en": "Audio-reactive graphic spectrum analyzer",
+      "fr": "Analyseur de spectre audio graphique",
+      "de": "Grafischer Audio-Spektrumanalysator",
+      "it": "Analizzatore di spettro audio grafico",
+      "pl": "Graficzny analizator widma dźwięku",
+      "ru": "Графический анализатор спектра звука",
+      "es": "Analizador gráfico de espectro de audio"
+    },
+    "dependencies": [
+      "numpy"
+    ],
+    "previewUrl": "https://https://githubusercontent.com/project-owner/PeppyPlugins/main/screensavers/spectrum/plugin.png"
+  },
+  {
+    "id": "stock",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "cs": "Akcie",
+      "nl": "Aandelen",
+      "en": "Stock",
+      "fr": "Bourse",
+      "de": "Aktien",
+      "it": "Borsa",
+      "pl": "Giełda",
+      "ru": "Акции",
+      "es": "Bolsa"
+    },
+    "description": {
+      "cs": "Zobrazuje aktuální kurzy akcií a denní změny",
+      "nl": "Toont actuele aandelenkoersen en dagelijkse wijzigingen",
+      "en": "Displays live stock quotes and daily market changes",
+      "fr": "Affiche les cours boursiers et les variations quotidiennes",
+      "de": "Zeigt aktuelle Aktienkurse und Tagesänderungen an",
+      "it": "Mostra le quotazioni azionarie e le variazioni giornaliere",
+      "pl": "Wyświetla notowania giełdowe i dzienne zmiany kursów",
+      "ru": "Отображает биржевые котировки и дневные изменения",
+      "es": "Muestra cotizaciones bursátiles y cambios diarios"
+    },
+    "dependencies": [
+      "requests"
+    ],
+    "previewUrl": "https://https://githubusercontent.com/project-owner/PeppyPlugins/main/screensavers/stock/plugin.png"
+  }
+]

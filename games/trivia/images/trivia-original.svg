@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="256px" height="256px" viewBox="0 0 256 256" enable-background="new 0 0 256 256" xml:space="preserve">
+  <defs>
+    <linearGradient id="gradient" gradientUnits="userSpaceOnUse" x1="0" y1="256" x2="0" y2="0">
+      <stop offset="0%" style="stop-color:#404040;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#A0A0A0;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer square (#808080) with speech bubble cutout (creating a 6px transparent gap) -->
+  <path fill="#808080" fill-rule="evenodd" d="
+    M 16 16 H 240 V 240 H 16 Z
+    M 40 38 H 216 V 182 H 153 L 128 211 L 103 182 H 40 Z" />
+
+  <!-- Speech bubble (#C0C0C0) with "?" punched out -->
+  <path fill="#C0C0C0" fill-rule="evenodd" d="
+    M 46 44 H 210 V 176 H 150 L 128 202 L 106 176 H 46 Z
+    M 102 88
+    C 102 68, 154 68, 154 90
+    C 154 106, 134 112, 134 124
+    V 132 H 122 V 122
+    C 122 106, 142 100, 142 90
+    C 142 80, 114 80, 114 90
+    H 102 Z
+    M 121 144 H 135 V 158 H 121 Z" />
+</svg>

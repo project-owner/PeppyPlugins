@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="256px" height="256px" viewBox="0 0 256 256" enable-background="new 0 0 256 256" xml:space="preserve">
+  <defs>
+    <linearGradient id="gradient" gradientUnits="userSpaceOnUse" x1="0" y1="256" x2="0" y2="0">
+      <stop offset="0%" style="stop-color:#404040;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#A0A0A0;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Full-Size Back Card (#808080, 98..228, y: 28..206) with 8px Gap Cutout and Two Diamond Cutouts -->
+  <path fill="#808080" fill-rule="evenodd" d="
+    M 112 28 H 214 A 14 14 0 0 1 228 42 V 192 A 14 14 0 0 1 214 206 H 166 V 64 A 22 22 0 0 0 144 42 H 98 A 14 14 0 0 1 112 28 Z
+    M 197 64 L 213 82 L 197 100 L 181 82 Z
+    M 197 134 L 213 152 L 197 170 L 181 152 Z" />
+
+  <!-- Full-Size Front Card (#C0C0C0, 28..158, y: 50..228) with "A" and Spade Cutouts -->
+  <path fill="#C0C0C0" fill-rule="evenodd" d="
+    M 42 50 H 144 A 14 14 0 0 1 158 64 V 214 A 14 14 0 0 1 144 228 H 42 A 14 14 0 0 1 28 214 V 64 A 14 14 0 0 1 42 50 Z
+    M 56 64 L 44 92 H 51 L 53.5 85 H 62.5 L 65 92 H 72 L 60 64 Z
+    M 58 71 L 61 80 H 55 Z
+    M 93 110
+    C 93 110, 66 132, 66 148
+    C 66 159, 75 165, 84 165
+    C 88 165, 91 163, 93 160
+    L 84 178 H 102 L 93 160
+    C 95 163, 98 165, 102 165
+    C 111 165, 120 159, 120 148
+    C 120 132, 93 110, 93 110 Z" />
+</svg>
