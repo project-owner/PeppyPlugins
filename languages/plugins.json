@@ -1,1 +1,191 @@
-[]
+[
+  {
+    "id": "English-USA",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "en": "English-USA",
+      "de": "Englisch-USA",
+      "fr": "Anglais-USA",
+      "it": "Inglese-USA",
+      "es": "Inglés-USA",
+      "ru": "Английский-США",
+      "nl": "Englisch-USA",
+      "cs": "Angličtina",
+      "pl": "Angielski"
+    },
+    "description": {
+      "en": "English (USA) localization pack for Peppy Player UI"
+    },
+    "previewUrl": "https://githubusercontent.comEnglish-USA/flag.png",
+    "dependencies": []
+  },
+  {
+    "id": "German",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "en": "German",
+      "de": "Deutsch",
+      "fr": "Allemand",
+      "it": "Tedesco",
+      "es": "Alemán",
+      "ru": "Немецкий",
+      "nl": "Deutsch",
+      "cs": "Němčina",
+      "pl": "Niemiecki"
+    },
+    "description": {
+      "en": "Deutsch localization pack for Peppy Player UI"
+    },
+    "previewUrl": "https://githubusercontent.comGerman/flag.png",
+    "dependencies": []
+  },
+  {
+    "id": "French",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "en": "French",
+      "de": "Französisch",
+      "fr": "Français",
+      "it": "Francese",
+      "es": "Francés",
+      "ru": "Французский",
+      "nl": "Französisch",
+      "cs": "Francouzština",
+      "pl": "Francuski"
+    },
+    "description": {
+      "en": "Français localization pack for Peppy Player UI"
+    },
+    "previewUrl": "https://githubusercontent.comFrench/flag.png",
+    "dependencies": []
+  },
+  {
+    "id": "Italian",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "en": "Italian",
+      "de": "Italienisch",
+      "fr": "Italien",
+      "it": "Italiano",
+      "es": "Italiano",
+      "ru": "Итальянский",
+      "nl": "Italienisch",
+      "cs": "Italština",
+      "pl": "Włoski"
+    },
+    "description": {
+      "en": "Italiano localization pack for Peppy Player UI"
+    },
+    "previewUrl": "https://githubusercontent.comItalian/flag.png",
+    "dependencies": []
+  },
+  {
+    "id": "Spanish",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "en": "Spanish",
+      "de": "Spanisch",
+      "fr": "Espagnol",
+      "it": "Spagnolo",
+      "es": "Español",
+      "ru": "Испанский",
+      "nl": "Spanisch",
+      "cs": "Španělština",
+      "pl": "Hiszpański"
+    },
+    "description": {
+      "en": "Español localization pack for Peppy Player UI"
+    },
+    "previewUrl": "https://githubusercontent.comSpanish/flag.png",
+    "dependencies": []
+  },
+  {
+    "id": "Russian",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "en": "Russian",
+      "de": "Russisch",
+      "fr": "Russe",
+      "it": "Russa",
+      "es": "Ruso",
+      "ru": "Русский",
+      "nl": "Russisch",
+      "cs": "Ruština",
+      "pl": "Rosyjski"
+    },
+    "description": {
+      "en": "Русский localization pack for Peppy Player UI"
+    },
+    "previewUrl": "https://githubusercontent.comRussian/flag.png",
+    "dependencies": []
+  },
+  {
+    "id": "Dutch",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "en": "Dutch",
+      "de": "Niederländisch",
+      "fr": "Néerlandaise",
+      "it": "Olandese",
+      "es": "Holandesa",
+      "ru": "Нидерландский",
+      "nl": "Nederlands",
+      "cs": "Holandština",
+      "pl": "Duński"
+    },
+    "description": {
+      "en": "Nederlands localization pack for Peppy Player UI"
+    },
+    "previewUrl": "https://githubusercontent.comDutch/flag.png",
+    "dependencies": []
+  },
+  {
+    "id": "Czech",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "en": "Czech",
+      "de": "Tschechisch",
+      "fr": "Tcheque",
+      "it": "Ceco",
+      "es": "Checo",
+      "ru": "Чешский",
+      "nl": "Tsjechisch",
+      "cs": "Čeština",
+      "pl": "Czeski"
+    },
+    "description": {
+      "en": "Čeština localization pack for Peppy Player UI"
+    },
+    "previewUrl": "https://githubusercontent.comCzech/flag.png",
+    "dependencies": []
+  },
+  {
+    "id": "Polish",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "en": "Polish",
+      "de": "Polnisch",
+      "fr": "Polonais",
+      "it": "Polacca",
+      "es": "Polaco",
+      "ru": "Польский",
+      "nl": "Poolse",
+      "cs": "Polština",
+      "pl": "Polski"
+    },
+    "description": {
+      "en": "Polski localization pack for Peppy Player UI"
+    },
+    "previewUrl": "https://githubusercontent.comPolish/flag.png",
+    "dependencies": []
+  }
+]

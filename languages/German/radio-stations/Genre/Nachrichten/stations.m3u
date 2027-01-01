@@ -1,0 +1,54 @@
+#Radio LORA. München
+http://live.lora924.de:8000/lora-hq.mp3
+#Bayern 1
+https://dispatcher.rndfnk.com/br/br1/obb/mp3/mid
+#BR24
+https://dispatcher.rndfnk.com/br/br24/live/mp3/mid
+#Deutschlandfunk
+http://st01.dlf.de/dlf/01/128/mp3/stream.mp3
+#MDR AKTUELL Livestream
+http://mdr-284340-0.cast.mdr.de/mdr/284340/0/mp3/high/stream.mp3
+#MDR Sachsen-Anhalt
+https://mdr-mdrsachsenanhalt-live.sslcast.addradio.de/mdr/mdrsachsenanhalt/live/mp3/128/stream.mp3
+#hr-info
+http://hr-hrinfo-live.cast.addradio.de/hr/hrinfo/live/mp3/128/stream.mp3
+#hr1
+http://hr-hr1-live.cast.addradio.de/hr/hr1/live/mp3/128/stream.mp3
+#rbb inforadio
+https://rbb-inforadio-live.cast.addradio.de/rbb/inforadio/live/mp3/mid
+#SWR1 Rheinland-Pfalz
+https://liveradio.swr.de/sw282p3/swr1rp/play.mp3
+#SWR1 Baden-Württemberg
+https://liveradio.swr.de/sw282p3/swr1bw/play.mp3
+#SWR2
+https://liveradio.swr.de/sw282p3/swr2/play.mp3
+#SWR3
+https://liveradio.swr.de/sw282p3/swr3/play.mp3
+#SWR4
+https://liveradio.swr.de/sw282p3/swr4rp/play.mp3
+#SWR AKTUELL
+https://liveradio.swr.de/sw331ch/swraktuell/play.mp3
+#Bremen Eins
+https://icecast.radiobremen.de/rb/bremeneins/live/mp3/128/stream.mp3
+#Bremen Zwei
+https://icecast.radiobremen.de/rb/bremenzwei/live/mp3/128/stream.mp3
+#NDR 90,3
+http://icecast.ndr.de/ndr/ndr903/hamburg/mp3/128/stream.mp3
+#NDR 1 Niedersachsen
+http://icecast.ndr.de/ndr/ndr1niedersachsen/hannover/mp3/128/stream.mp3
+#NDR 2
+http://icecast.ndr.de/ndr/ndr2/niedersachsen/mp3/128/stream.mp3
+#NDR Info
+http://icecast.ndr.de/ndr/ndrinfo/niedersachsen/mp3/128/stream.mp3
+#SR 1
+https://sr.audiostream.io/sr/1009/mp3/128/sr1
+#Radio Hamburg
+https://edge51.streamonkey.net/rhh-1036
+#Radio Eins
+https://rbb-radioeins-live.cast.addradio.de/rbb/radioeins/live/mp3/mid
+#Radio Dresden
+http://streaming.radiodresden.de/radio-dresden_simulcast_192k_mp3
+#Donau 3 FM
+https://donau3fm-live.cast.addradio.de/donau3fm/live/mp3/high?ar-distributor=ffa0
+#Radio Bonn
+https://rbrs-live.cast.addradio.de/rbrs/live/mp3/high?ar-distributor=ffa0

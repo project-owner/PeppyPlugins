@@ -1,0 +1,18 @@
+[Plugin Metadata]
+version = 1.0.0
+author = Peppy Player
+built.in = False
+voice.assistant.code = nl
+weather.code = nl
+
+[Translations]
+English-USA = Englisch-USA
+German = Deutsch
+French = Französisch
+Italian = Italienisch
+Spanish = Spanisch
+Russian = Russisch
+Dutch = Nederlands
+Czech = Tsjechisch
+Polish = Poolse
+

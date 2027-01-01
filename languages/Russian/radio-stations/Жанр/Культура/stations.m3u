@@ -1,0 +1,32 @@
+#Старое радио
+http://server.audiopedia.su:8000/ices128
+#Радио Культура
+http://icecast.vgtrk.cdnvideo.ru/kulturafm_mp3_192kbps
+#Модель для сборки
+http://mds-station.com:8000/mds
+#Звезда
+https://icecast-zvezda.mediacdn.ru/radio/zvezda/zvezda_128
+#Юмор FM
+https://pub0301.101.ru:8443/stream/air/mp3/256/102
+#Анекдот (101.ru)
+http://pub0302.101.ru:8000/stream/trust/mp3/128/20
+#Классика жанра (101.ru)
+http://pub0302.101.ru:8000/stream/trust/mp3/128/21
+#Юмор Non Stop (101.ru)
+http://pub0302.101.ru:8000/stream/trust/mp3/128/22
+#Comedy Radio
+http://pub0302.101.ru:8000/stream/air/aac/64/202
+#Радиокнига
+http://bookradio.hostingradio.ru:8069/fm
+#Радио Фантастики
+http://fantasyradioru.no-ip.biz:8000/;stream.nsv
+#Литературное радио
+http://79.137.234.183:8000/;stream.mp3
+#Звукокнига
+http://94.181.45.104:8005/;stream.nsv/
+#Поэзия на Classic
+http://jfm1.hostingradio.ru:14536/pcstream.mp3
+#Аншлаг FM
+http://air.radiorecord.ru:8102/ansh_128
+#Время Звучать!
+http://vzradio.ru:8000/onair
