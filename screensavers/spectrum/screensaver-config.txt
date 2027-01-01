@@ -2,9 +2,10 @@
 version = 1.0.0
 use.websocket = True
 python.dependencies = numpy
+internally.refreshed = True
 
 [Plugin Configuration]
-spectrum =
+spectrum = 
 spectrum.folder = 480x320
 screen.width = 800
 screen.height = 480
@@ -16,7 +17,7 @@ update.ui.interval = 0.04
 depth = 32
 exit.on.touch = False
 use.logging = False
-use.test.data =
+use.test.data = 
 
 [sdl.env]
 framebuffer.device = /dev/fb1
@@ -27,3 +28,4 @@ video.driver = dummy
 video.display = :0
 double.buffer = True
 no.frame = False
+

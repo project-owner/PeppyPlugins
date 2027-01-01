@@ -2,6 +2,7 @@
 version = 1.0.0
 use.websocket = True
 python.dependencies = numpy
+internally.refreshed = True
 
 [Plugin Configuration]
 meter = random
@@ -72,3 +73,4 @@ update.period = 0.033
 output.websocket = False
 target.url = ws://localhost:8000/ws
 update.period = 0.033
+

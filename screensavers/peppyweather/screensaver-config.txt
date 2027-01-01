@@ -1,7 +1,8 @@
 [Plugin Metadata]
 version = 1.0.0
-use.websocket = False
+use.websocket = True
 python.dependencies = requests
+requires.internet = True
 
 [Plugin Configuration]
 city = San Francisco
@@ -9,5 +10,6 @@ latitude = 37.764674036818256
 longitude = -122.44241680572988
 unit = F
 update.period = 10
-api.key =
-weather.update.period =
+api.key = 
+weather.update.period = 
+

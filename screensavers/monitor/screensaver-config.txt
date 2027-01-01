@@ -1,7 +1,8 @@
 [Plugin Metadata]
 version = 1.0.0
-use.websocket = False
+use.websocket = True
 python.dependencies = psutil>=5.9.0
 
 [Plugin Configuration]
 update.period = 8
+

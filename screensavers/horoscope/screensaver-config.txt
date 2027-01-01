@@ -1,6 +1,7 @@
 [Plugin Metadata]
 version = 1.0.0
-use.websocket = False
+use.websocket = True
+requires.internet = True
 
 [Plugin Configuration]
 update.period = 16
@@ -18,3 +19,4 @@ sagittarius = True
 capricorn = True
 aquarius = True
 pisces = True
+
