@@ -38,11 +38,15 @@ def draw_sudoku():
 def draw_puzzle():
     img = diagonal_gradient((26, 132, 118), (10, 44, 46))
     d = ImageDraw.Draw(img)
-    colors = ((255, 110, 95), (75, 195, 245), (255, 200, 70))
-    coords = ((64, 64), (206, 64), (64, 206))
+    colors = (
+        (255, 110, 95),   # Top-left: coral red
+        (75, 195, 245),   # Top-right: sky blue
+        (255, 200, 70),   # Bottom-left: warm gold
+        (72, 225, 168),   # Bottom-right: bright mint green
+    )
+    coords = ((64, 64), (206, 64), (64, 206), (206, 206))
     for idx, (x0, y0) in enumerate(coords):
         d.rounded_rectangle((x0, y0, x0 + 130, y0 + 130), radius=18, fill=colors[idx])
-    d.rounded_rectangle((206, 206, 336, 336), radius=18, fill=(18, 68, 74), outline=(120, 210, 195), width=5)
     return img
 
 def draw_blackjack():
@@ -85,25 +89,31 @@ def draw_trivia():
     ink = (48, 24, 18)
     d.ellipse((cx - 128, cy - 128, cx + 128, cy + 128), fill=(255, 210, 70))
 
-    # Smooth thick question mark hook + stem + rounded caps + dot
     pts = list()
-    arc_cx, arc_cy, arc_r = cx, cy - 38, 46
-    for deg in range(195, 415, 5):
+    arc_cx, arc_cy, arc_r = cx, cy - 42, 46
+    for deg in range(195, 396, 1):
         rad = math.radians(deg)
         pts.append((arc_cx + math.cos(rad) * arc_r, arc_cy + math.sin(rad) * arc_r))
-    pts.append((cx + 8, cy + 12))
-    pts.append((cx, cy + 28))
-    pts.append((cx, cy + 44))
+
+    # Smooth cubic Bezier transition from end of arc into vertical stem
+    p0 = pts[-1]
+    p1 = (arc_cx + 38, arc_cy + 34)
+    p2 = (cx, cy + 4)
+    p3 = (cx, cy + 38)
+    for i in range(1, 51):
+        t = i / 50.0
+        mt = 1.0 - t
+        bx = (mt ** 3) * p0[0] + 3 * (mt ** 2) * t * p1[0] + 3 * mt * (t ** 2) * p2[0] + (t ** 3) * p3[0]
+        by = (mt ** 3) * p0[1] + 3 * (mt ** 2) * t * p1[1] + 3 * mt * (t ** 2) * p2[1] + (t ** 3) * p3[1]
+        pts.append((bx, by))
 
     stroke = 24
     half = stroke // 2
-    for i in range(len(pts) - 1):
-        d.line((pts[i], pts[i + 1]), fill=ink, width=stroke)
     for px, py in pts:
         d.ellipse((px - half, py - half, px + half, py + half), fill=ink)
 
     dot_r = 14
-    d.ellipse((cx - dot_r, cy + 76 - dot_r, cx + dot_r, cy + 76 + dot_r), fill=ink)
+    d.ellipse((cx - dot_r, cy + 74 - dot_r, cx + dot_r, cy + 74 + dot_r), fill=ink)
     return img
 
 GENERATORS = {
