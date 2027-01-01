@@ -3,6 +3,7 @@ version = 1.0.0
 use.websocket = True
 python.dependencies = numpy
 internally.refreshed = True
+startup.usage.flag = spectrum
 
 [Plugin Configuration]
 spectrum = 
