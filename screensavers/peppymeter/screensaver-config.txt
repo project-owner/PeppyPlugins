@@ -2,6 +2,7 @@
 version = 1.0.0
 use.websocket = True
 python.dependencies = numpy
+built.in = True
 internally.refreshed = True
 startup.usage.flag = vu.meter
 

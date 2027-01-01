@@ -42,17 +42,14 @@ PIECE_FILES = {
     "K": "king.svg",
 }
 
-
 def _default_svg_dir():
-    """ Resolve <PeppyRoot>/icons/chess directly from <PeppyRoot>/util/chessutil.py """
-    util_dir = os.path.abspath(os.path.dirname(__file__))
-    peppy_root = os.path.dirname(util_dir)
-    candidate = os.path.join(peppy_root, "game", "chesspuzzles", "images", "chess")
+    """ Resolve chess SVG directory inside the chesspuzzles plugin folder """
+    plugin_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    candidate = os.path.join(plugin_root, "images", "chess")
     if os.path.isdir(candidate):
         return candidate
     logging.error(f"Chess SVG folder not found at {candidate}, falling back to icons/chess")
     return os.path.join("icons", "chess")
-
 
 class ChessUtil:
     """ Utility class for fetching, parsing, validating, and rendering Lichess Chess Puzzles """

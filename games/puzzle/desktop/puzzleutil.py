@@ -3,7 +3,7 @@ import random
 
 GRID_SIZES = [3, 4, 5]  # Easy (3x3), Medium (4x4), Hard (5x5)
 SHUFFLE_MOVES = [60, 140, 260]
-SLIDES_DIR = os.path.join("screensaver", "slideshow", "slides")
+SLIDES_DIR = os.path.join("screensaver", "slideshow", "images", "slides")
 
 class PuzzleUtil:
     """ Sliding picture puzzle state, guaranteed-solvable shuffler, and slide discovery """
@@ -14,17 +14,17 @@ class PuzzleUtil:
         self.image_idx = 0
         self.difficulty_idx = 0
         self.size = 3
-        self.board = []      # 2D list of tile indices (0 .. size*size - 2), None = empty slot
+        self.board = list()      # 2D list of tile indices (0 .. size*size - 2), None = empty slot
         self.empty_pos = (2, 2)
         self.moves = 0
         self.is_won = False
 
     def _discover_images(self):
         if not os.path.isdir(self.slides_dir):
-            return []
+            return list()
         files = sorted(
             f for f in os.listdir(self.slides_dir)
-            if f.lower().endswith(".png") and os.path.isfile(os.path.join(self.slides_dir, f))
+            if f.lower().endswith((".png", ".jpg", ".jpeg")) and os.path.isfile(os.path.join(self.slides_dir, f))
         )
         return [os.path.join(self.slides_dir, f) for f in files]
 
@@ -59,7 +59,7 @@ class PuzzleUtil:
         steps = SHUFFLE_MOVES[self.difficulty_idx]
         for _ in range(steps):
             er, ec = self.empty_pos
-            neighbors = []
+            neighbors = list()
             for dr, dc in ((-1, 0), (1, 0), (0, -1), (0, 1)):
                 if last_dir and (dr, dc) == (-last_dir[0], -last_dir[1]):
                     continue

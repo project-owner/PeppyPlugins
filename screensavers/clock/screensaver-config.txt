@@ -1,6 +1,7 @@
 [Plugin Metadata]
 version = 1.0.0
 use.websocket = True
+built.in = True
 show.in.info.popup = True
 info.popup.order = 1
 

@@ -14,15 +14,15 @@ class SudokuScreen(GameScreen):
         GameScreen.__init__(self, util, KEY_SUDOKU, listeners)
         self.game = SudokuUtil()
 
-        self.diff_labels = []
-        self.action_labels = []
+        self.diff_labels = list()
+        self.action_labels = list()
         self._load_labels()
 
         self.selected = (0, 0)
         self.cell_buttons = [[None] * 9 for _ in range(9)]
-        self.diff_buttons = []
-        self.num_buttons = []
-        self.action_buttons = []
+        self.diff_buttons = list()
+        self.num_buttons = list()
+        self.action_buttons = list()
         self.max_btn_text_w = 0
         self.diff_row_h = 0
         self.num_row_h = 0
@@ -78,7 +78,7 @@ class SudokuScreen(GameScreen):
         panel_x = self.grid_rect.right + gap
         panel_y = board_y
         panel_w = (center.right - gap) - panel_x
-        panel_h = board_px
+        panel_h = self.grid_rect.bottom - panel_y
 
         total_rows = 5
         total_cols = 3
@@ -114,7 +114,7 @@ class SudokuScreen(GameScreen):
         )
 
         # Row 0: Easy / Medium / Hard
-        self.diff_buttons = []
+        self.diff_buttons = list()
         for idx, label in enumerate(self.diff_labels):
             rect = pygame.Rect(col_x[idx], row_y[0], col_widths[idx], row_heights[0])
             btn = self._make_text_button(
@@ -125,7 +125,7 @@ class SudokuScreen(GameScreen):
             self.diff_buttons.append(btn)
 
         # Rows 1-3: 1-9 Keypad
-        self.num_buttons = []
+        self.num_buttons = list()
         for n in range(1, 10):
             r_idx = 1 + (n - 1) // 3
             c_idx = (n - 1) % 3
@@ -143,7 +143,7 @@ class SudokuScreen(GameScreen):
             ("hint", self.action_labels[1], lambda state: self._on_hint_click()),
             ("new", self.action_labels[2], lambda state: self._new_game()),
         ]
-        self.action_buttons = []
+        self.action_buttons = list()
         for c_idx, (key, label, handler) in enumerate(actions):
             rect = pygame.Rect(col_x[c_idx], row_y[4], col_widths[c_idx], row_heights[4])
             btn = self._make_text_button(key, label, rect, self.label_font_size, handler)
@@ -224,6 +224,7 @@ class SudokuScreen(GameScreen):
             fg = self.c_contrast if is_new_solved else self.c_bright
             self._style_button(btn, self.action_labels[idx], self.c_dark_light, fg, label_font)
 
+        pygame.display.update(self.layout.CENTER)
         self._notify_web_ui()
 
     def set_current(self, state=None):
