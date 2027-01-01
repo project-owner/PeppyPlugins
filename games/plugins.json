@@ -32,15 +32,15 @@
     "version": "1.0.0",
     "author": "Peppy Player",
     "name": {
-      "cs": "Chesspuzzles",
-      "nl": "Chesspuzzles",
-      "en": "Chesspuzzles",
-      "fr": "Chesspuzzles",
-      "de": "Chesspuzzles",
-      "it": "Chesspuzzles",
-      "pl": "Chesspuzzles",
-      "ru": "Chesspuzzles",
-      "es": "Chesspuzzles"
+      "cs": "Šachové úlohy",
+      "nl": "Schaakpuzzels",
+      "en": "Chess Puzzles",
+      "fr": "Problèmes d'échecs",
+      "de": "Schachrätsel",
+      "it": "Puzzle di scacchi",
+      "pl": "Zadania szachowe",
+      "ru": "Шахматные задачи",
+      "es": "Problemas de ajedrez"
     },
     "description": {
       "en": "Daily and tactical mate-in-1/2/3 chess puzzles from Lichess",
