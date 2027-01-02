@@ -1,0 +1,18 @@
+[Plugin Metadata]
+version = 1.0.0
+author = Peppy Player
+built.in = True
+language = English-USA
+top.folder = Genre
+
+[Translations]
+English-USA = English-USA
+German = German
+French = French
+Italian = Italian
+Spanish = Spanish
+Russian = Russian
+Dutch = Dutch
+Czech = Czech
+Polish = Polish
+

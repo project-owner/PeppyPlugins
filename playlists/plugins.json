@@ -1,1 +1,127 @@
-[]
+[
+  {
+    "id": "Czech",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "en": "Čeština",
+      "cs": "Čeština"
+    },
+    "description": {
+      "en": "Čeština curated radio stations across genres"
+    },
+    "previewUrl": "https://githubusercontent.comCzech/flag.png",
+    "dependencies": []
+  },
+  {
+    "id": "Dutch",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "en": "Nederlands",
+      "nl": "Nederlands"
+    },
+    "description": {
+      "en": "Nederlands curated radio stations across genres"
+    },
+    "previewUrl": "https://githubusercontent.comDutch/flag.png",
+    "dependencies": []
+  },
+  {
+    "id": "English-USA",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "en": "English-USA"
+    },
+    "description": {
+      "en": "English (USA) curated radio stations across genres"
+    },
+    "previewUrl": "https://githubusercontent.comEnglish-USA/flag.png",
+    "dependencies": []
+  },
+  {
+    "id": "French",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "en": "Français",
+      "fr": "Français"
+    },
+    "description": {
+      "en": "Français curated radio stations across genres"
+    },
+    "previewUrl": "https://githubusercontent.comFrench/flag.png",
+    "dependencies": []
+  },
+  {
+    "id": "German",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "en": "Deutsch",
+      "de": "Deutsch"
+    },
+    "description": {
+      "en": "Deutsch curated radio stations across genres"
+    },
+    "previewUrl": "https://githubusercontent.comGerman/flag.png",
+    "dependencies": []
+  },
+  {
+    "id": "Italian",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "en": "Italiano",
+      "it": "Italiano"
+    },
+    "description": {
+      "en": "Italiano curated radio stations across genres"
+    },
+    "previewUrl": "https://githubusercontent.comItalian/flag.png",
+    "dependencies": []
+  },
+  {
+    "id": "Polish",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "en": "Polski",
+      "pl": "Polski"
+    },
+    "description": {
+      "en": "Polski curated radio stations across genres"
+    },
+    "previewUrl": "https://githubusercontent.comPolish/flag.png",
+    "dependencies": []
+  },
+  {
+    "id": "Russian",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "en": "Русский",
+      "ru": "Русский"
+    },
+    "description": {
+      "en": "Русский curated radio stations across genres"
+    },
+    "previewUrl": "https://githubusercontent.comRussian/flag.png",
+    "dependencies": []
+  },
+  {
+    "id": "Spanish",
+    "version": "1.0.0",
+    "author": "Peppy Player",
+    "name": {
+      "en": "Español",
+      "es": "Español"
+    },
+    "description": {
+      "en": "Español curated radio stations across genres"
+    },
+    "previewUrl": "https://githubusercontent.comSpanish/flag.png",
+    "dependencies": []
+  }
+]
